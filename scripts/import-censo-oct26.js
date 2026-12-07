@@ -10,7 +10,7 @@
 // emails and CV links): the two .xlsx response sheets exported from Forms,
 // plus the Drive upload folders FotosIndividuales/ and CaratulaWeb/. Each
 // later export is a superset of the earlier ones (the forms stayed open), so
-// the default is the latest: censo_oct26_extension_2 (November 2026). An
+// the default is the latest: censo_oct26_extension_3 (December 2026). An
 // export may carry only one of the forms: whatever it lacks (a sheet, a photo)
 // is taken from the newest earlier data/censo_oct26*/ that has it.
 //
@@ -31,7 +31,7 @@ const ROOT = path.join(__dirname, "..");
 const DIR_ARG = process.argv.find((a) => a.startsWith("--dir="));
 const CENSO = DIR_ARG
   ? path.resolve(DIR_ARG.slice("--dir=".length))
-  : path.join(ROOT, "data", "censo_oct26_extension_2");
+  : path.join(ROOT, "data", "censo_oct26_extension_3");
 // The chosen export first, then every earlier one, newest first.
 const SOURCES = [
   CENSO,
@@ -113,10 +113,13 @@ function readSheet(file) {
 function censoFile(dir, name) {
   const key = (s) => s.normalize("NFC").replace(/[\s  ]+/g, " ");
   const want = key(name);
+  // An export may also carry the uploads loose, next to the sheets.
   for (const src of SOURCES) {
-    if (!fs.existsSync(path.join(src, dir))) continue;
-    const found = fs.readdirSync(path.join(src, dir)).find((f) => key(f) === want);
-    if (found) return path.join(src, dir, found);
+    for (const d of [path.join(src, dir), src]) {
+      if (!fs.existsSync(d)) continue;
+      const found = fs.readdirSync(d).find((f) => key(f) === want);
+      if (found) return path.join(d, found);
+    }
   }
   throw new Error(`Missing ${dir}/${name}`);
 }
@@ -219,6 +222,25 @@ const AMENDMENTS = {
     memberTitles: {
       "Deborah Keszenman": "Docente Libre Honoraria (Responsable del Lab. de Radiobiología Médica y Ambiental)",
     },
+    // The December 2026 form repeated the summary as the overview; the
+    // previous overview stays (decided by the DCB).
+    researchIntro:
+      "El Grupo de Biofisicoquímica comprende un laboratorio de Biomembranas y uno de Radiobiología. Se han ido entrelazando temas que vinculan membranas biológicas, transportadores, daño oxidativo del ADN, y más recientemente la poli-ADP-ribosilación.",
+  },
+  lgmh: {
+    // The group's correction after the December 2026 form: her undergraduate
+    // thesis is supervised by Julio da Luz, not Ana María Soler.
+    addMembers: [
+      {
+        name: "Pierina Umpierre",
+        title: "Ayudante contratado (Gdo 1, 30 hs/sem)",
+        thesis: {
+          level: "grado",
+          program: "Licenciatura en Biotecnología, CENUR Litoral Norte",
+          advisors: "Dr. Julio da Luz",
+        },
+      },
+    ],
   },
   // Professional degrees as the group publishes them.
   "moleculas-bioactivas": {
@@ -340,6 +362,7 @@ function applyAmendments(group, { citations, report }) {
     if (p) p.title = title;
     else report.push(`${group.slug}: enmienda para ${name}, que no está en el grupo`);
   }
+  if (a.researchIntro && group.researchLines) group.researchLines.intro = { es: a.researchIntro, en: "" };
   for (const person of a.addMembers ?? []) {
     const roster = [group.lead, group.coLead, ...group.members].filter(Boolean);
     const found = roster.find((p) => samePerson(p.name, person.name));
@@ -359,6 +382,15 @@ const TEXT_FIXES = [
   ["Rhipicephalus microplus (Inés, Maca-Rosina Silva responsable).", "Rhipicephalus microplus (Responsables: Inés Telles, Macarena Eugui, Rosina Silva)."],
   ["Laboratorio de virología molecular, CENUR Litoral Norte, UdelaR", "Laboratorio de Virología, CENUR Litoral Norte, UdelaR"],
   ["Laboratorio de Virología Molecular DCB", "Laboratorio de Virología DCB"],
+  // December 2026 resubmissions (LGMH, Biofisicoquímica): cut-off title, typos.
+  ["poblaciones humanas de Uruguay (\"", "poblaciones humanas de Uruguay\""],
+  ["Ciclo Inicial Optátivo", "Ciclo Inicial Optativo"],
+  ["Curso Hemoterapía", "Curso de Hemoterapia"],
+  ["PEDECIBA Quimíca", "PEDECIBA Química"],
+  ["epitelio a meséquima", "epitelio a mesénquima"],
+  ["Facultad de CIencias", "Facultad de Ciencias"],
+  ["Despegue CIentífico", "Despegue Científico"],
+  ["Grupo de BIofisicoquímica", "Grupo de Biofisicoquímica"],
 ];
 
 // How each name is published. People typed their own name; this adds the
@@ -661,11 +693,21 @@ const COVERS = {
   rumiantes: "Imagen_portada_DCB - Richard Núñez Olivera.jpg",
   ugb: "Imagen_UGB - Nelida Rodriguez Osorio.png",
   virologiamolec: "Integrantes Lab Virología Cenur Litoral Norte Udelar Salto - Rodney Colina.jpeg",
-  bfq: "izquierda control sin colageno 24h - Laura Lafon-Hughes.tif",
+  // December 2026 resubmissions: logo-like images, shown whole (see CONTAIN).
+  bfq: "IMAGEN TIPO LOGO BFQ - Laura Lafon-Hughes.jpg",
+  lgmh: "4a Logo LGMH Vectorizado - Ana Maria Soler.jpg",
   libiam: "LIBiAM - Carlo Biancardi.png",
   danslab: "MMBAI_cover_dcb - Pablo Dans.png",
   "moleculas-bioactivas": "Moléculas Bioactivas - Zoraima Artía.png",
   "ecologia-vertebrados": "WhatsApp Image 2026-09-21 at 15.25.57 - Diego Queirolo.jpeg",
+};
+// Covers that are logos or illustrations: fit whole inside the frame on their
+// own background color instead of being cropped like a photo.
+// `crop` keeps only the illustration's own panel (BFQ's has tinted side bands);
+// the margins repeat the edge pixels so the padding is seamless.
+const CONTAIN = {
+  bfq: { crop: { left: 322, top: 0, width: 766, height: 768 } },
+  lgmh: {},
 };
 
 // ---------------------------------------------------------------------------
@@ -822,7 +864,10 @@ function applyGroupForm(group, row, ctx) {
     if (!isReal(name) && !isReal(inst)) continue;
     const c = {};
     if (isReal(name)) c.name = clean(name.replace(/\/\s*$/, ""));
-    if (c.name && own.some((p) => samePerson(p.name, c.name))) {
+    // The surname must match too: "José Manuel Verdes y María Belén Varela"
+    // shares two given names with member María José Zuluaga.
+    const isOwn = (p) => samePerson(p.name, c.name) && personKey(c.name).includes(personKey(p.name).at(-1));
+    if (c.name && own.some(isOwn)) {
       report.push(`${slug}: colaborador ${c.name} es integrante del grupo (omitido)`);
       continue;
     }
@@ -1065,7 +1110,8 @@ async function main() {
     answeredGroups.add(slug);
     applyGroupForm(groups[slug], row, { index, citations, report, respondents });
     if (COVERS[slug]) {
-      photoJobs.push({ src: censoFile("CaratulaWeb", COVERS[slug]), out: groups[slug].image, cover: true });
+      groups[slug].image ??= `/images/groups/${slug}.jpg`;
+      photoJobs.push({ src: censoFile("CaratulaWeb", COVERS[slug]), out: groups[slug].image, cover: true, contain: CONTAIN[slug] });
     }
   }
   for (const g of Object.values(groups)) applyAmendments(g, { citations, report });
@@ -1094,8 +1140,10 @@ async function main() {
     }
   }
   const usedPhotos = new Set(photoJobs.map((j) => j.src));
-  for (const f of fs.readdirSync(path.join(CENSO, "FotosIndividuales"))) {
-    if (!usedPhotos.has(path.join(CENSO, "FotosIndividuales", f))) report.push(`foto sin usar: ${f}`);
+  // Photos come from the newest export that has the folder.
+  const photoDir = SOURCES.map((s) => path.join(s, "FotosIndividuales")).find((d) => fs.existsSync(d));
+  for (const f of photoDir ? fs.readdirSync(photoDir) : []) {
+    if (!usedPhotos.has(path.join(photoDir, f))) report.push(`foto sin usar: ${f}`);
   }
   console.log(report.map((l) => `  - ${l}`).join("\n"));
 
@@ -1115,6 +1163,19 @@ async function main() {
   const sharp = require("sharp");
   for (const j of photoJobs) {
     const out = path.join(ROOT, "public", j.out);
+    if (j.contain) {
+      // The page shows covers at 16:9 inside a 4:3 file: fit the image in the
+      // 16:9 band so nothing of it is cut, then pad to 4:3.
+      let img = sharp(j.src).rotate();
+      if (j.contain.crop) img = sharp(await img.extract(j.contain.crop).toBuffer());
+      const fitted = await img.resize(1200, 675, { fit: "inside" }).toBuffer({ resolveWithObject: true });
+      const { width, height } = fitted.info;
+      const side = (1200 - width) / 2, band = (900 - height) / 2;
+      await sharp(fitted.data)
+        .extend({ left: Math.floor(side), right: Math.ceil(side), top: Math.floor(band), bottom: Math.ceil(band), extendWith: "copy" })
+        .jpeg({ quality: 85 }).toFile(out);
+      continue;
+    }
     if (j.cover) {
       await sharp(j.src).rotate().resize(1200, 900, { fit: "cover", position: sharp.strategy.attention }).jpeg({ quality: 82 }).toFile(out);
       continue;

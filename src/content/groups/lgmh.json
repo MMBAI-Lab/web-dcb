@@ -7,64 +7,89 @@
   "campus": "Salto",
   "email": "jdal@fmed.edu.uy",
   "summary": {
-    "es": "Aborda, desde una perspectiva de genética poblacional, problemas de salud relevantes para la región: farmacogenética de la leucemia linfoblástica aguda pediátrica, hemoglobinopatías, ancestralidad, y el sistema sanguíneo Rhesus, entre otras líneas.",
-    "en": "Addresses region-relevant health problems from a population genetics perspective: pharmacogenetics of pediatric acute lymphoblastic leukemia, hemoglobinopathies, ancestry, and the Rhesus blood group system, among other lines."
+    "es": "El Laboratorio de Genética Molecular Humana estudia la variabilidad genética humana y su relación con la salud, integrando enfoques de genética molecular y poblacional. Sus investigaciones abordan problemas de relevancia regional y nacional, con el objetivo de generar conocimiento que contribuya a una mejor comprensión de la diversidad genética y las enfermedades.",
+    "en": ""
   },
   "researchLines": {
     "intro": {
-      "es": "El Laboratorio de Genética Molecular Humana, dirigido por el Prof. Agregado Dr. Julio da Luz, está ubicado en la sede Salto. Aborda, desde una perspectiva de genética poblacional, problemas de salud relevantes para la región y el país.",
-      "en": "The Laboratory of Human Molecular Genetics, led by Prof. Agregado Dr. Julio da Luz, is based at the Salto campus. It addresses region- and country-relevant health problems from a population genetics perspective."
+      "es": "Nuestra investigación se centra en el estudio de la variabilidad genética humana y su relación con la salud, mediante enfoques de genética molecular y poblacional. Buscamos comprender cómo las variantes genéticas y la diversidad de las poblaciones se relacionan con la predisposición a enfermedades, sus características clínicas y la respuesta a los tratamientos. Integramos herramientas de caracterización molecular y análisis genético para abordar problemas de relevancia biomédica, con especial atención a la población uruguaya, y contribuir al desarrollo de estrategias orientadas a una medicina más personalizada.",
+      "en": ""
     },
     "lines": [
       {
         "title": {
-          "es": "Farmacogenética",
-          "en": "Pharmacogenetics"
+          "es": "Farmacogenética de la Leucemia Linfoblástica Aguda",
+          "en": ""
         },
         "body": {
-          "es": "Farmacogenética de la Leucemia Linfoblástica Aguda pediátrica y de los inhibidores de la recaptación de serotonina (ISRS).",
-          "en": "Pharmacogenetics of pediatric Acute Lymphoblastic Leukemia and of selective serotonin reuptake inhibitors (SSRIs)."
-        }
+          "es": "Estudiamos la influencia de la variabilidad genética en la respuesta y toxicidad al tratamiento de la leucemia linfoblástica aguda pediátrica, con el objetivo de contribuir a la optimización terapéutica y al desarrollo de estrategias de medicina personalizada.",
+          "en": ""
+        },
+        "institutions": [
+          "DCB",
+          "Fundación Pérez Scremini"
+        ]
       },
       {
         "title": {
-          "es": "Hemoglobinopatías y anemias",
-          "en": "Haemoglobinopathies and anaemias"
+          "es": "Genética Molecular del sistema sanguíneo Rhesus (Rh)",
+          "en": ""
         },
         "body": {
-          "es": "Genética de hemoglobinopatías y bases genéticas de la anemia por déficit de hierro.",
-          "en": "Genetics of haemoglobinopathies and the genetic bases of iron-deficiency anaemia."
-        }
+          "es": "Estudiamos la variabilidad genética del sistema sanguíneo Rhesus (Rh), con énfasis en los genes RHD y RHCE, para mejorar la caracterización de variantes y contribuir a optimizar la compatibilidad transfusional.",
+          "en": ""
+        },
+        "institutions": [
+          "DCB",
+          "Hospital de Clínicas, Facultad de Medicina, UdelaR",
+          "Banco de Sangre Salto (Eritrom)",
+          "Banco de Sangre de Paysandú (Hospital Escuela del Litoral Dr. Galán y Rocha)"
+        ]
       },
       {
         "title": {
-          "es": "Ancestralidad al norte de Uruguay",
-          "en": "Ancestry in northern Uruguay"
+          "es": "Caracterización Molecular de Hemoglobinopatías",
+          "en": ""
         },
         "body": {
-          "es": "Estudio de la ancestralidad genética de la población del norte del país.",
-          "en": "Study of the genetic ancestry of the population of northern Uruguay."
-        }
+          "es": "Estudiamos las variantes genéticas asociadas a hemoglobinopatías mediante herramientas de caracterización molecular, con el objetivo de mejorar su diagnóstico y comprender su distribución y diversidad en la población.",
+          "en": ""
+        },
+        "institutions": [
+          "DCB",
+          "Fundación Pérez Scremini",
+          "Universidad Estadual de Campinas, Brasil"
+        ]
       },
       {
         "title": {
-          "es": "Sistema sanguíneo Rhesus",
-          "en": "Rhesus blood group system"
+          "es": "Farmacogenética de antidepresivos",
+          "en": ""
         },
         "body": {
-          "es": "Caracterización molecular del sistema sanguíneo Rhesus (Rh).",
-          "en": "Molecular characterisation of the Rhesus (Rh) blood group system."
-        }
+          "es": "Estudiamos variantes genéticas relacionadas con el metabolismo y la respuesta a los antidepresivos inhibidores selectivos de la recaptación de serotonina (ISRS), con el objetivo de contribuir a la optimización de la farmacoterapia y la personalización del tratamiento.",
+          "en": ""
+        },
+        "institutions": [
+          "DCB",
+          "Centro Médico Salto",
+          "ASSE"
+        ]
       },
       {
         "title": {
-          "es": "Cáncer colorrectal y biopsias líquidas",
-          "en": "Colorectal cancer and liquid biopsies"
+          "es": "Ancestralidad, diversidad y variabilidad genética de las poblaciones humanas de Uruguay",
+          "en": ""
         },
         "body": {
-          "es": "Detección de mutaciones de interés terapéutico en cáncer colorrectal a partir de biopsias líquidas.",
-          "en": "Detection of therapeutically relevant mutations in colorectal cancer from liquid biopsies."
-        }
+          "es": "Estudiamos la composición ancestral, la diversidad y la variabilidad genética de las poblaciones humanas de Uruguay, como una línea transversal que complementa las demás áreas de investigación y aporta contexto poblacional para comprender la variabilidad genética y su relación con la salud.",
+          "en": ""
+        },
+        "institutions": [
+          "DCB",
+          "Facultad de Medicina, UdelaR, Facultad de Humanidades y Ciencias de la Educación, UdelaR",
+          "CENUR Noreste, UdelaR"
+        ]
       }
     ]
   },
@@ -121,7 +146,7 @@
       "thesis": {
         "level": "grado",
         "program": "Licenciatura en Biotecnología, CENUR Litoral Norte",
-        "advisors": "Dra. Ana María Soler"
+        "advisors": "Dr. Julio da Luz"
       },
       "links": {
         "cvuy": "https://exportcvuy.anii.org.uy//cv/?6d85a1f62741a81363d5fc9d827db6d1"
@@ -153,61 +178,64 @@
   ],
   "collaborators": [
     {
-      "name": "Departamento de Antropología Biológica, Facultad de Humanidades y Ciencias de la Educación, Universidad de la República",
-      "institution": ""
+      "name": "Dra. Susan Jorge",
+      "institution": "Faculdade de Ciências Médicas, Universidad Estadual de Campinas",
+      "country": "Brasil",
+      "topic": "Hemoglobinopatías"
     },
     {
-      "name": "Polo de Desarrollo Universitario \"Diversidad Genética Humana\", CENUR Noroeste, sede Tacuarembó",
-      "institution": ""
+      "name": "Dr. Magnun Nueldo Nunes dos Santos",
+      "institution": "Faculdade de Ciências Médicas, Universidad Estadual de Campinas",
+      "country": "Brasil",
+      "topic": "Hemoglobinopatías"
     },
     {
-      "name": "Departamento de Genética, Facultad de Medicina, Universidad de la República",
-      "institution": ""
+      "name": "Dra. Magdalena Schelotto",
+      "institution": "Fundación Pérez Scremini",
+      "country": "Uruguay",
+      "topic": "Leucemia Linfoblástica Aguda; Hemoglobinopatías"
     },
     {
-      "name": "Fundación Pérez Scremini",
-      "institution": ""
+      "name": "Dra. Gabriela Rivas",
+      "institution": "Hospital de Clínicas, Facultad de Medicina, UdelaR",
+      "country": "Uruguay",
+      "topic": "Grupo Sanguíneo Rh"
     },
     {
-      "name": "Unidad Académica de Medicina Transfusional y Hemoterapia, Hospital de Clínicas Dr. Manuel Quintela, Montevideo",
-      "institution": ""
+      "name": "Dra. Mónica Sans",
+      "institution": "Facultad de Humanidades y Ciencias de la Educación, UdelaR",
+      "country": "Uruguay",
+      "topic": "Ancestralidad y Diversidad en Poblaciones Humanas"
     },
     {
-      "name": "Hospital Regional de Salto, Administración de los Servicios de Salud del Estado",
-      "institution": "ASSE"
+      "name": "Dra. Ileana Corvo",
+      "institution": "Moléculas Bioactivas, DCB, CENUR Litoral Norte, UdelaR",
+      "country": "Uruguay",
+      "topic": "Leucemia Linfoblástica Aguda"
     },
     {
-      "name": "Banco de Sangre Salto (ERITROM), Salto",
-      "institution": ""
-    },
-    {
-      "name": "Hospital Escuela del Litoral, Dr. Galán y Rocha, Paysandú",
-      "institution": ""
-    },
-    {
-      "name": "Centro de Asistencia Médica de la Sociedad Médico Quirúrgica de Salto",
-      "institution": ""
-    },
-    {
-      "name": "Red de Atención Primaria (RAP), Administración de los Servicios de Salud del Estado",
-      "institution": "ASSE"
-    },
-    {
-      "name": "Laboratório de Identificação e Caracterização das Hemoglobinopatias, Universidade Estadual de Campinas, São Paulo, Brasil",
-      "institution": ""
-    },
-    {
-      "name": "Hemoglobinopathies Center of Expertise, Department of Clinical Genetics (LDGA), Leiden University Medical Center (LUMC), The Netherlands",
-      "institution": ""
+      "name": "Dra. Daiana Mir",
+      "institution": "Genómica y Bioinformática, DCB, CENUR Litoral Norte, UdelaR",
+      "country": "Uruguay",
+      "topic": "Filodinámica viral (VIH)"
     }
   ],
   "publications": [
     {
-      "doi": "10.3389/fphar.2023.1278769",
-      "citation": "Burgueño-Rodríguez G, Méndez Y, Olano N, Schelotto M, Castillo L, Soler AM, et al. Pharmacogenetics of pediatric acute lymphoblastic leukemia in Uruguay: adverse events related to induction phase drugs. Frontiers in Pharmacology. 2023;14. https://doi.org/10.3389/fphar.2023.1278769"
+      "doi": "10.1002/jia2.70157",
+      "citation": "Podchibiakin AA, Flieller R, Ruchansky D, Brasesco M, Cortinas MN, Lizasoain A, et al. Nationwide molecular epidemiology of HIV‐1 in Uruguay (2007–2021): lineage diversity, BF1 recombinant complexity and epidemiological patterns. Journal of the International AIDS Society. 2026;29(S3). https://doi.org/10.1002/jia2.70157"
     },
     {
-      "citation": "Salas-Hernández A, Galleguillos M, Carrasco M, López-Cortés A, Redal MA, Fonseca-Mendoza D, et al. An updated examination of the perception of barriers for pharmacogenomics implementation and the usefulness of drug/gene pairs in Latin America and the Caribbean. Frontiers in Pharmacology. 2023;14:1196."
+      "doi": "10.1111/ijlh.14277",
+      "citation": "Soler AM, Pedroso GA, Geraldo APM, Albuquerque DM, Costa FF, Santos MNN, et al. A novel α0‐thalassemia deletion in a Brazilian child with hb H disease: −−mococa. International Journal of Laboratory Hematology. 2024;46(4):747-50. https://doi.org/10.1111/ijlh.14277"
+    },
+    {
+      "doi": "10.3389/fphar.2023.1175737",
+      "citation": "Salas-Hernández A, Galleguillos M, Carrasco M, López-Cortés A, Redal MA, Fonseca-Mendoza D, et al. An updated examination of the perception of barriers for pharmacogenomics implementation and the usefulness of drug/gene pairs in Latin America and the Caribbean. Frontiers in Pharmacology. 2023;14. https://doi.org/10.3389/fphar.2023.1175737"
+    },
+    {
+      "doi": "10.3389/fphar.2023.1278769",
+      "citation": "Burgueño-Rodríguez G, Méndez Y, Olano N, Schelotto M, Castillo L, Soler AM, et al. Pharmacogenetics of pediatric acute lymphoblastic leukemia in Uruguay: adverse events related to induction phase drugs. Frontiers in Pharmacology. 2023;14. https://doi.org/10.3389/fphar.2023.1278769"
     },
     {
       "doi": "10.1590/1678-4685-GMB-2020-0399",
@@ -226,105 +254,210 @@
       "citation": "Soler AM, Schelotto M, de Oliveira Mota N, Dorta Ferreira R, Sonati MDF, da Luz JA. The –(α)5.2Deletion detected in a Uruguayan family: first case report in the Americas. Hemoglobin. 2016;40(4):289-92. https://doi.org/10.1080/03630269.2016.1200072"
     },
     {
+      "doi": "10.31052/1853.1180.v23.n2.21185",
+      "citation": "Varela R, Russo S, Ferreira F, Lequini N, Savio E, Gonzalez M, et al. Prevalencia de anemia en niñas/os de 6 a 48 meses que concurren a dos CAIF de la ciudad de salto. Revista de Salud Pública. 2019;23(2):69-77. https://doi.org/10.31052/1853.1180.v23.n2.21185"
+    },
+    {
       "doi": "10.1590/S1415-47572013005000027",
       "citation": "Luz JD, Ávila A, Icasuriaga S, Gongóra M, Castillo L, Serrón A, et al. Frequency and spectrum of hemoglobinopathy mutations in a Uruguayan pediatric population. Genetics and Molecular Biology. 2013;36(3):316-22. https://doi.org/10.1590/S1415-47572013005000027"
+    },
+    {
+      "citation": "Julio da Luz, Ana María Soler Cantera, Magnum Nueldo Nunes dos Santos (En edición) “Hemoglobinopathies in Latin America”. Editors: PhD. Janet Hoenicka, PhD. Mariela Larrandaburu, PhD. Henriette Raventós, PhD. Mónica Sans, PhD. Ricardo Verdugo. Human Genetics in Latin America (Vol. 1): Admixture and Human Disease (published by Springer Nature)."
+    },
+    {
+      "citation": "Luis A. Quiñones, Julio da Luz, Patricia Esperón, Andrés López-Cortés, Beatriz Mancheco, Adrián Llerena (En edición). \"Pharmacogenetics and Pharmacogenomics in Latin American Populations: Admixture and Drug Response\". Editors: PhD. Janet Hoenicka, PhD. Mariela Larrandaburu, PhD. Henriette Raventós, PhD. Mónica Sans, PhD. Ricardo Verdugo. Human Genetics in Latin America (Vol. 1): Admixture and Human Disease (published by Springer Nature)."
     }
   ],
   "teaching": [
     {
-      "es": "Genética General (2015-actualidad). Dictado de clases teóricas y seminarios teórico-prácticos de investigación. Coordinación desde 2015 a la fecha (Dr. Julio da Luz y Dra. Ana María Soler)",
-      "en": "General Genetics (2015-present). Lectures and theoretical-practical research seminars. Coordinated from 2015 to date (Dr. Julio da Luz and Dra. Ana María Soler)",
+      "es": "Genética General. Ciclo Biología-Bioquímica (CBB)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Introducción a las Ciencias Biológicas I (2015-actualidad). Dictado de clases teóricas y moderación de grupos de discusión. Coordinación desde 2016 (Dra. Ana María Soler)",
-      "en": "Introduction to Biological Sciences I (2015-present). Lectures and moderation of discussion groups. Coordinated since 2016 (Dra. Ana María Soler)",
+      "es": "Biología Molecular. Licenciatura en Biotecnología",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Ciclo Básico Clínico Comunitario, Unidad Curricular 12: Digestivo, Renal, Endócrino, Metabolismo, Reproducción y Desarrollo (DREM) (2021-actualidad). Dictado de discusiones grupales",
-      "en": "Basic Community Clinical Cycle, Curricular Unit 12: Digestive, Renal, Endocrine, Metabolism, Reproduction and Development (DREM) (2021-present). Group discussions",
+      "es": "Unidad Curricular 12 (UC12) —Digestivo, Renal, Endócrino, Metabolismo, Reproducción y Desarrollo (DREMRD). Carrera Doctor en Medicina.",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Ciclo de Metodología Científica II, Unidad Curricular 24 (2021-actualidad). Dictado de Proyecto de Investigación",
-      "en": "Scientific Methodology Cycle II, Curricular Unit 24 (2021-present). Research Project instruction",
+      "es": "Bases Biomoleculares I. Ciclo Inicial Optativo del Área Salud (CIO-Salud)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Bases Biomoleculares I (2020-actualidad) y Bases Biomoleculares II (2019). Dictado de clases teóricas, discusiones grupales y prácticos de laboratorio",
-      "en": "Biomolecular Foundations I (2020-present) and Biomolecular Foundations II (2019). Lectures, group discussions and laboratory practicals",
+      "es": "Bases Biomoleculares II. Ciclo Inicial Optativo del Área Salud (CIO-Salud)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Introducción a las Ciencias Biológicas II (2014-2015). Dictado de seminarios",
-      "en": "Introduction to Biological Sciences II (2014-2015). Seminars",
+      "es": "Introducción a las Ciencias Biológicas I. Ciclo Biología-Bioquímica (CBB)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Bases Genéticas del Cáncer. PEDECIBA-Facultad de Ciencias y PROINBIO-Facultad de Medicina (2014-actualidad, posgrado)",
-      "en": "Genetic Bases of Cancer. PEDECIBA-Facultad de Ciencias and PROINBIO-Facultad de Medicina (2014-present, graduate)",
+      "es": "Introducción a las Ciencias Biológicas II. Ciclo Biología-Bioquímica (CBB)",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "Metodología Científica II. Carrera Doctor en Medicina.",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "Farmacogenética, Facultad de Química. PEDECIBA Química",
+      "en": "",
       "levels": [
         "posgrado"
       ]
     },
     {
-      "es": "Curso de Aplicación Diagnóstica de la Biología Molecular. Hospital de Clínicas - Facultad de Medicina (2017, 2023, posgrado)",
-      "en": "Molecular Biology Diagnostic Applications Course. Hospital de Clínicas - Facultad de Medicina (2017, 2023, graduate)",
+      "es": "Bases Genéticas del Cáncer. Facultad de Medicina. ProInBio y PEDECIBA",
+      "en": "",
       "levels": [
         "posgrado"
       ]
     },
     {
-      "es": "Programa internacional en farmacogenómica y sus aplicaciones clínicas. Universidad de Costa Rica (2022, posgrado)",
-      "en": "International program in pharmacogenomics and its clinical applications. Universidad de Costa Rica (2022, graduate)",
+      "es": "Curso de Hemoterapia. Escuela de Tecnología Médica (EUTM), Facultad de Medicina",
+      "en": "",
       "levels": [
         "posgrado"
+      ]
+    },
+    {
+      "es": "Curso Aplicación Diagnóstica de la Biología Molecular. Hospital de Clínicas.",
+      "en": "",
+      "levels": [
+        "posgrado"
+      ]
+    },
+    {
+      "es": "Pasantía de estudiantes de Profesorado de Biología del Centro Regional de Profesores del Litoral (CeRP), Salto",
+      "en": "",
+      "levels": [
+        "otras"
       ]
     }
   ],
   "outreach": [
     {
-      "es": "Tutorías de pasantía de investigación de estudiantes de cuarto año de profesorado del CERP, especialidad Ciencias Biológicas",
-      "en": "Research internship mentoring for fourth-year CERP teacher-training students, Biological Sciences specialty",
+      "es": "Charla divulgativa \"¿Mujer indígena en Salto?",
+      "en": "",
+      "kinds": [
+        "medios"
+      ]
+    },
+    {
+      "es": "Charla divulgativa \"Nosotras investigamos en la región\"",
+      "en": "",
+      "kinds": [
+        "medios"
+      ]
+    },
+    {
+      "es": "Charla divulgativa \"¿Cómo se comunica la ciencia?\" para 6to año primaria, (Colegio Instituto Latinoamericano, Maldonado, Uruguay)",
+      "en": "",
       "kinds": [
         "educativo"
       ]
     },
     {
-      "es": "Charlas a diferentes públicos en el marco de las actividades de la Semana de la Ciencia y Tecnología",
-      "en": "Talks to varied audiences as part of Science and Technology Week activities",
+      "es": "Dictado de taller sobre uso del Microscopio óptico dirigido a estudiantes de 6to año de escuela",
+      "en": "",
+      "kinds": [
+        "educativo"
+      ]
+    },
+    {
+      "es": "Comité organizador y Comité Ejecutivo del XX Congreso Latinoamericano de Genética (ALAG2026)",
+      "en": "",
       "kinds": [
         "eventos"
       ]
     },
     {
-      "es": "Charlas y talleres en centros educativos sobre temas relacionados con la genética",
-      "en": "Talks and workshops at schools on genetics-related topics",
+      "es": "Feria de Ciencias “TODO TIENE SU CIENCIA”, Semana de Ciencia y Tecnología, Salto",
+      "en": "",
       "kinds": [
-        "educativo"
+        "eventos"
       ]
     },
     {
-      "es": "Participación en entrevistas y ciclos de divulgación en medios de prensa locales",
-      "en": "Participation in interviews and outreach series in local press media",
+      "es": "Jornada Universidad de Puertas abiertas",
+      "en": "",
       "kinds": [
-        "medios"
+        "eventos"
+      ]
+    },
+    {
+      "es": "Evaluadores en la Feria de Clubes de Ciencias (MEC) de alumnos de primaria y secundaria",
+      "en": "",
+      "kinds": [
+        "eventos"
+      ]
+    },
+    {
+      "es": "Comité Organizador evento \"El VIH de HOY\" (2024). CENUR Litoral Norte-sede Salto",
+      "en": "",
+      "kinds": [
+        "eventos"
       ]
     }
   ],
   "logo": "/images/logos/lgmh-logo.png",
-  "image": "/images/groups/lgmh.jpg"
+  "image": "/images/groups/lgmh.jpg",
+  "currentProjects": [
+    {
+      "title": "Fosfatidilinositol-fosfato quinasas como blanco terapéutico en Enfermedades Hematológicas: Caracterización genética y funcional de los genes PIP4K2A, PIP4K2B y PIP4K2C en Leucemia Linfoblástica Aguda y Hemoglobinopatías",
+      "funder": "Agencia Nacional de Investigación e Innovación (ANII) – Fondo María Viñas (FMV)",
+      "period": "May 2026 - May 2029",
+      "role": "Responsable"
+    },
+    {
+      "title": "Caracterización Molecular del Sistema Sanguíneo Rh, una estrategia para la optimización del uso de Hemocomponentes",
+      "funder": "Agencia Nacional de Investigación e Innovación (ANII) – Fondo María Viñas (FMV)",
+      "period": "Abr 2025 - Set 2027",
+      "role": "Responsable"
+    },
+    {
+      "title": "Caracterización farmacogenómica de pacientes de la Red de Atención Primaria de la Administración de Servicios de Salud del Estado-Salto",
+      "funder": "Comisión Sectorial de Investigación Científica (CSIC) – I+D.",
+      "period": "Abr 2025 - Abr 2027",
+      "role": "Responsable"
+    },
+    {
+      "title": "Caracterización Molecular del Sistema Rhesus en individuos RhD negativos y RhD variantes de Uruguay",
+      "funder": "Ministerio de Educación y Cultura (MEC) – Fondo Vaz Ferreira (FVF)",
+      "period": "Mar 2024 - Set 2026",
+      "role": "Responsable"
+    },
+    {
+      "title": "Farmacogenética del tratamiento con antidepresivos del tipo inhibidores selectivos de la recaptación de serotonina",
+      "funder": "Agencia Nacional de Investigación e Innovación (ANII) – Fondo María Viñas (FMV)",
+      "period": "Mar 2027 - Mar 2029",
+      "role": "Responsable"
+    }
+  ]
 }

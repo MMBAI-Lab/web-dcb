@@ -5,29 +5,41 @@
     "en": "Biophysical Chemistry"
   },
   "campus": "Salto",
-  "email": "polo.biofisicoquimica@gmail.com",
+  "email": "dpeluffo@unorte.edu.uy",
   "summary": {
-    "es": "Estudiamos in vitro cinética de reacciones nitro-oxidativas, y en cultivos celulares: transporte de aminoácidos catiónicos; toxicidad ambiental (UV, plaguicidas); daño y reparación del ADN; formación/composición de sinapsis neuronales; transición de epitelio a mesénquima en un modelo de cáncer colorrectal. En varios de estos modelos estudiamos roles de la poli-ADP-ribosilación.",
+    "es": "Estudiamos in vitro cinética de reacciones nitro-oxidativas, y en cultivos celulares: transporte de aminoácidos catiónicos; toxicidad ambiental (UV, plaguicidas); daño y reparación del ADN; formación/composición de sinapsis neuronales; transición de epitelio a mesénquima en un modelo de cáncer colorrectal. En varios de estos modelos estudiamos roles de la poli-ADP-ribosilación y marcadores de estrés oxidativo.",
     "en": ""
   },
   "researchLines": {
     "intro": {
-      "es": "El Grupo de BIofisicoquímica comprende un laboratorio de Biomembranas y uno de Radiobiología. Se han ido entrelanzando temas que vinculan membranas biológicas, transportadores, daño oxidativo del ADN, y más recientemente la poli-ADP-ribosilación.",
+      "es": "El Grupo de Biofisicoquímica comprende un laboratorio de Biomembranas y uno de Radiobiología. Se han ido entrelazando temas que vinculan membranas biológicas, transportadores, daño oxidativo del ADN, y más recientemente la poli-ADP-ribosilación.",
       "en": ""
     },
     "lines": [
       {
         "title": {
-          "es": "Transporte de L-arginina y producción de especies reactivas de oxígeno y nitrógeno",
+          "es": "Transporte de L-arginina y producción de especies reactivas de oxígeno (ROS) y nitrógeno (RNS)",
           "en": ""
         },
         "body": {
-          "es": "",
+          "es": "El aminoácido dibásico L-arginina requiere de un transportador (CAT) para atravesar la membrana celular. Una vez dentro de la célula, entre sus varios destinos, es el sustrato de la enzima NOS (sintasa de Óxido Nítrico) para la síntesis de NO, un segundo mensajero y potente vasodilatador. Cuando la L-arginina se halla en cantidades subóptimas, la NOS desacopla sus subunidades y produce el ROS radical superóxido, el cual en combinación con NO produce el RNS peroxinitrito. En nuestro grupo estudiamos el transporte de arginina y estas especies reactivas in vitro y en modelos celulares, en salud y enfermedad.",
           "en": ""
         },
         "institutions": [
-          "DCB",
-          "CEINBIO, Facultad de Medicina, Udelar"
+          "Históricamente involucradas: New Jersey Medical School, CENUR Litoral Norte"
+        ]
+      },
+      {
+        "title": {
+          "es": "Poli-ADP-ribosilación (PARilación) asociada a uniones adherentes y al citoesqueleto de actina en diversos tejidos",
+          "en": ""
+        },
+        "body": {
+          "es": "a) PARilación a nivel del cinturón de adhesión epitelial y cambios durante la transición de epitelio a mesénquima. Cambios asociados al cáncer de colon. Roles de la PARilación de Vinculina en el anclaje del cinturón de actina a la zónula adherens; b) PARilación asociada a las uniones adherentes transinápticas en células HT22 y próximamente en modelos murinos. CENUR Litoral Norte; Fac. de Ciencias",
+          "en": ""
+        },
+        "institutions": [
+          "Históricamente involucradas: Instituto de Investigaciones Biológicas Clemente Estable, Instituto de Genética y Biología Molecular (Argentina), University of North Dakota, CENUR Litoral Norte, Hospital Regional de Salto, Facultad de Ciencias"
         ]
       },
       {
@@ -36,62 +48,71 @@
           "en": ""
         },
         "body": {
-          "es": "",
+          "es": "El anión peroxinitrito -producido por el mal funcionamiento de la enzima NOS en condiciones de L-arginina limitante- es un poderoso agente nitrante de anillos aromáticos y oxidante de grupos sulfhidrilo. Entre los blancos de nitración, nos dedicamos a estudiar las bases púricas del ADN, en particular los cursos temporales y la dependencia con la temperatura, el pH, los niveles de CO2 y la fuerza iónica para la formación de 8-NitroGuanina (y su estabilidad).",
           "en": ""
         },
         "institutions": [
-          "DCB",
-          "CEINBIO, Facultad de Medicina, Udelar",
-          "IQUIFIB, Facultad de Farmacia y BIoquímica, Universidad de Buenos Aires"
+          "Centro de Investigaciones Biomédicas (CEINBIO, Facultad de Medicina)"
         ]
       },
       {
         "title": {
-          "es": "Toxicidad ambiental (UV, plaguicidas, metales, etc)",
+          "es": "Toxicidad ambiental en líneas celulares de piel humana",
           "en": ""
         },
         "body": {
-          "es": "",
+          "es": "Estudiamos los efectos combinados de plaguicidas, metales, y radiación UV sobre la viabilidad, el daño genómico y el estrés oxidativo en un modelo celular de queratinocitos de piel humana. Contamos con irradiador UV, sondas fluorescentes, instrumental para Ensayo Cometa, ensayo MTT, etc. y análisis isobolográfico de las posibles interacciones.",
           "en": ""
         },
         "institutions": [
-          "DCB",
-          "Departamento de Aguas de CENUR LN",
-          "Bard College"
+          "Históricamente: Bard College, NY, USA y Latin America Comet Group (LA-COMET)"
         ]
       },
       {
         "title": {
-          "es": "Poli-ADP-ribosilación nuclear y citoplásmica en salud y enfermedad",
+          "es": "Poli-ADP-ribosilación (PARilación) nuclear: roles en procesos de daño y reparación del ADN",
           "en": ""
         },
         "body": {
-          "es": "Transición de epitelio a mesénquima en un modelo de cáncer colorrectal; sinaptogénesis y neuritogénesis; daño y reparación del ADN.",
+          "es": "Los inhibidores de poli-ADP-ribosil polimerasas (PARPs) bloquean la reparación e inducen el colapso de las horquillas de replicación. El inhibidor de PARPs Olaparib fue usado clínicamente para el tratamiento de cáncer de ovario en pacientes con mutación en BRCA, bajo el paradigma de letalidad sintética. Sin embargo, se observó que no todos los pacientes con cáncer y mutación en BRCA se benefician del Olaparib y que hay pacientes sin mutación en BRCA que responden al Olaparib. Nuestros trabajos con Olaparib aportan elementos para resolver estas preguntas, intentando comprender mecanismos básicos y predecir la respuesta a inhibidores de PARPs, apuntando así hacia la medicina personalizada en cánceres de origen epitelial.",
           "en": ""
         },
         "institutions": [
-          "DCB",
-          "Hospital Regional de Salto (HRS)",
-          "IIBCE-MEC",
-          "Universidad de North Dakota (UND), Estados Unidos",
-          "INGEBI, Argentina",
-          "Facultad de Veterinaria, UdelaR"
+          "Históricamente involucradas: Instituto de Investigaciones Biológicas Clemente Estable, Instituto de Genética y Biología Molecular (Argentina), CENUR Litoral Norte"
         ]
       }
     ]
   },
   "currentProjects": [
     {
-      "title": "Proyecto I+D CSIC: \"Sintasas de óxido nítrico, caveolinas y nitración vs. poli(ADP-ribosilación) de vinculina en cáncer de colon de pacientes del Hospital de Salto y en la línea celular Caco-2: posible rol en la transición de epitelio a mesénquima\" (Responsables: Dr. Peluffo y Dra. Lafon-Hughes)"
+      "title": "Rol de la poli-ADP-ribosilación sobre la sinaptogénesis y procesos de memoria en modelos celulares y animales",
+      "funder": "ANII. Fondo Clemente Estable & colabora PEDECIBA Despegue Científico",
+      "period": "2027-2028",
+      "role": "Responsable"
     },
     {
-      "title": "Proyecto de Doctorado PEDECIBA: \"Nitración de purinas del ADN en distintos niveles de organización nucleotídica y su procesamiento por mecanismos no enzimáticos y/o enzimáticos\" (Responsable: Mag. Sánchez. Orientadores: Dr. Peluffo y Dra. Keszenman)"
+      "title": "Nitración de purinas del ADN en distintos niveles de organización nucleotídica y su procesamiento por mecanismos no enzimáticos y/o enzimáticos",
+      "funder": "PEDECIBA. Tesis de Doctorado",
+      "period": "2025-2028",
+      "role": "Responsable"
     },
     {
-      "title": "Proyecto de Maestría PEDECIBA: \"Estudio de las respuestas celulares a la exposición combinada de radiación ultravioleta, glifosato y arsénico\" (Responsable: Q.F. Gabrielli. Orientadores: Dr. Peluffo y Dra. Keszenman)"
+      "title": "Modulación de la transición de epitelio a mesénquima por el óxido nítrico y la poli-ADP-ribosilación en la línea celular Caco-2",
+      "funder": "CSIC I+D (22520220100646). PEDECIBA. Beca ANII.",
+      "period": "2024-2027",
+      "role": "Responsable"
     },
     {
-      "title": "Proyecto PAIE CSIC: \"Modulación de la sinaptogénesis in vitro por la actividad de Poli-ADP-ribosil-polimerasas (PARPs)\" (Estudiante referente: Emanuel Arce. Tutoras académicas: Dra. Lafon-Hughes y Dra. Zuluaga)"
+      "title": "Modificaciones postraduccionales de la Vinculina en la transición de epitelio a mesénquima",
+      "funder": "PEDECIBA. Se solicita beca CAP. Se presentó proyecto CSIC I+D en 2026-sin resolución .",
+      "period": "2025-2027",
+      "role": "Responsable"
+    },
+    {
+      "title": "Efecto de la citosina sobre la reacción de nitración de guanina por peroxinitrito: un estudio cinético-termodinámico y de resonancia magnética nuclear",
+      "funder": "PEDECIBA. Se solicita Beca ANII",
+      "period": "2026-2028",
+      "role": "Responsable"
     }
   ],
   "lead": {
@@ -194,16 +215,20 @@
   ],
   "publications": [
     {
-      "doi": "10.1021/acs.biochem.0c00729",
-      "citation": "Zheng R, da Rosa G, Dans PD, Peluffo RD. Molecular determinants for nitric oxide regulation of the murine cationic amino acid transporter CAT-2A. Biochemistry. 2020;59(44):4225-37. https://doi.org/10.1021/acs.biochem.0c00729"
+      "doi": "10.1007/s12551-025-01294-x",
+      "citation": "Mejías D, Seballos V, Lafon-Hughes L. Liquid‒liquid phase separation and poly(ADP‒ribosyl)ation in the context of ultraviolet radiation-induced stress in mammalian cells. Biophysical Reviews. 2025;17(2):499-510. https://doi.org/10.1007/s12551-025-01294-x"
     },
     {
-      "doi": "10.3390/ijms21218288",
-      "citation": "Perini V, Schacke M, Liddle P, Vilchez-Larrea S, Keszenman DJ, Lafon-Hughes L. PARP inhibitor olaparib causes no potentiation of the bleomycin effect in VERO cells, even in the presence of pooled ATM, DNA-PK, and LigIV inhibitors. International Journal of Molecular Sciences. 2020;21(21):8288. https://doi.org/10.3390/ijms21218288"
+      "doi": "10.1007/s12551-025-01298-7",
+      "citation": "Menoni M, Alcoba P, Zuluaga MJ, Peluffo RD. Generation of cellular reactive oxygen and nitrogen species by exposure to ultraviolet radiation. Biophysical Reviews. 2025;17(2):547-60. https://doi.org/10.1007/s12551-025-01298-7"
     },
     {
-      "doi": "10.7717/peerj.11442",
-      "citation": "Vilchez Larrea S, Valsecchi WM, Fernández Villamil SH, Lafon Hughes LI. First body of evidence suggesting a role of a tankyrase-binding motif (TBM) of vinculin (VCL) in epithelial cells. PeerJ. 2021;9:e11442. https://doi.org/10.7717/peerj.11442"
+      "doi": "10.1007/s12551-025-01275-0",
+      "citation": "Sánchez AG, Gabrielli A, Keszenman DJ. Impact of ecological UV radiation on the photochemistry of nuclear DNA. Biophysical Reviews. 2025;17(2):537-45. https://doi.org/10.1007/s12551-025-01275-0"
+    },
+    {
+      "doi": "10.1016/j.rbc.2024.100028",
+      "citation": "Sánchez AG, Keszenman DJ, Peluffo RD. Purine, nucleoside, and DNA nitration by peroxynitrite: mechanistic considerations. Redox Biochemistry and Chemistry. 2024;8:100028. https://doi.org/10.1016/j.rbc.2024.100028"
     },
     {
       "doi": "10.1016/j.freeradbiomed.2022.10.317",
@@ -214,100 +239,159 @@
       "citation": "LAFON-HUGHES L. Poly(ADP-ribose), adherens junctions, vinculin and the actin cytoskeleton: current evidence, future perspectives and implications. BIOCELL. 2022;46(12):2531-5. https://doi.org/10.32604/biocell.2022.022713"
     },
     {
-      "doi": "10.1016/j.rbc.2024.100028",
-      "citation": "Sánchez AG, Keszenman DJ, Peluffo RD. Purine, nucleoside, and DNA nitration by peroxynitrite: mechanistic considerations. Redox Biochemistry and Chemistry. 2024;8:100028. https://doi.org/10.1016/j.rbc.2024.100028"
+      "doi": "10.7717/peerj.11442",
+      "citation": "Vilchez Larrea S, Valsecchi WM, Fernández Villamil SH, Lafon Hughes LI. First body of evidence suggesting a role of a tankyrase-binding motif (TBM) of vinculin (VCL) in epithelial cells. PeerJ. 2021;9:e11442. https://doi.org/10.7717/peerj.11442"
     },
     {
-      "doi": "10.1007/s12551-025-01275-0",
-      "citation": "Sánchez AG, Gabrielli A, Keszenman DJ. Impact of ecological UV radiation on the photochemistry of nuclear DNA. Biophysical Reviews. 2025;17(2):537-45. https://doi.org/10.1007/s12551-025-01275-0"
+      "doi": "10.3390/ijms21218288",
+      "citation": "Perini V, Schacke M, Liddle P, Vilchez-Larrea S, Keszenman DJ, Lafon-Hughes L. PARP inhibitor olaparib causes no potentiation of the bleomycin effect in VERO cells, even in the presence of pooled ATM, DNA-PK, and LigIV inhibitors. International Journal of Molecular Sciences. 2020;21(21):8288. https://doi.org/10.3390/ijms21218288"
     },
     {
-      "doi": "10.1007/s12551-025-01298-7",
-      "citation": "Menoni M, Alcoba P, Zuluaga MJ, Peluffo RD. Generation of cellular reactive oxygen and nitrogen species by exposure to ultraviolet radiation. Biophysical Reviews. 2025;17(2):547-60. https://doi.org/10.1007/s12551-025-01298-7"
+      "doi": "10.1021/acs.biochem.0c00729",
+      "citation": "Zheng R, da Rosa G, Dans PD, Peluffo RD. Molecular determinants for nitric oxide regulation of the murine cationic amino acid transporter CAT-2A. Biochemistry. 2020;59(44):4225-37. https://doi.org/10.1021/acs.biochem.0c00729"
     },
     {
-      "doi": "10.1007/s12551-025-01294-x",
-      "citation": "Mejías D, Seballos V, Lafon-Hughes L. Liquid‒liquid phase separation and poly(ADP‒ribosyl)ation in the context of ultraviolet radiation-induced stress in mammalian cells. Biophysical Reviews. 2025;17(2):499-510. https://doi.org/10.1007/s12551-025-01294-x"
-    },
-    {
-      "doi": "10.1016/j.mrgentox.2026.503921",
-      "citation": "Rojas E, Brito L, Da Silva J, Espinosa-Reyes G, Flores-Márquez AR, Franco D, et al. The Latin America comet (LA-COMET) group: a bibliometric study and quantitative analysis of the technical implementation of the alkaline comet assay. Mutation Research - Genetic Toxicology and Environmental Mutagenesis. 2026;910:503921. https://doi.org/10.1016/j.mrgentox.2026.503921"
+      "doi": "10.1007/s12551-021-00870-1",
+      "citation": "Peluffo RD. Cationic amino acid transporters and their modulation by nitric oxide in cardiac muscle cells. Biophysical Reviews. 2021;13(6):1071-9. https://doi.org/10.1007/s12551-021-00870-1"
     }
   ],
   "teaching": [
     {
-      "es": "Biofísica. Ciclo Biología-Bioquímica",
-      "en": "Biophysics. Biology-Biochemistry track",
+      "es": "Introducción a las Ciencias Biológicas I y II. Ciclo Biología – Bioquímica (CBB)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Bases Biomoleculares II. CIO Salud",
-      "en": "Biomolecular Foundations II. CIO Salud",
+      "es": "Biofísica. Ciclo Biología – Bioquímica (CBB)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Unidad Curricular 8: Biofísica del músculo y la locomoción. Carrera de Doctor en Medicina, CENUR Litoral Norte",
-      "en": "Curricular Unit 8: Muscle and Locomotion Biophysics. Doctor of Medicine program, CENUR Litoral Norte",
+      "es": "Introducción a la Metodología Científica (CBB)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Unidad Curricular 11: Cardiovascular y respiratorio. Carrera de Doctor en Medicina, CENUR Litoral Norte",
-      "en": "Curricular Unit 11: Cardiovascular and Respiratory Systems. Doctor of Medicine program, CENUR Litoral Norte",
+      "es": "Biología Celular (CBB)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Unidad Curricular 12: Digestivo, renal, endócrino, metabolismo, reproductor y desarrollo. Carrera de Doctor en Medicina, CENUR Litoral Norte",
-      "en": "Curricular Unit 12: Digestive, Renal, Endocrine, Metabolic, Reproductive and Developmental Systems. Doctor of Medicine program, CENUR Litoral Norte",
+      "es": "Bases Biomoleculares I y II (homologable a 1er año de Fac. de Medicina). Ciclo Inicial Optativo – Area Salud (CIO-Salud)",
+      "en": "",
       "levels": [
         "grado"
       ]
     },
     {
-      "es": "Biofísica de ADN (posgrado)",
-      "en": "DNA Biophysics (graduate)",
+      "es": "UC8. Biología del Desarrollo y de los tejidos. Facultad de Medicina (2do año)",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "UC11. Cardiovascular y respiratorio. Facultad de Medicina (2do año)",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "UC12. Bioquímica para DREMRD. Facultad de Medicina (3er año)",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "UC13. Hematología e Inmunología. Facultad de Medicina (3er año)",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "UC24. Metodología Científica II. Facultad de Medicina (6to año)",
+      "en": "",
+      "levels": [
+        "grado"
+      ]
+    },
+    {
+      "es": "Curso PEDECIBA: Biofísica del ADN",
+      "en": "",
       "levels": [
         "posgrado"
       ]
     },
     {
-      "es": "Biofísica de la radiación ultravioleta (UV) ambiental y de importancia biomédica: efectos fisicoquímicos y biológicos a nivel celular (posgrado)",
-      "en": "Biophysics of Environmental and Biomedical Ultraviolet (UV) Radiation: physicochemical and cellular effects (graduate)",
+      "es": "Curso PEDECIBA: Biofísica de la radiación ultravioleta (UV) ambiental y de importancia biomédica. Efectos fisicoquímicos y biológicos a nivel celular",
+      "en": "",
       "levels": [
         "posgrado"
       ]
     },
     {
-      "es": "Curso PEDECIBA: Daño genómico por agentes físicos. Aplicaciones y herramientas para su estudio (posgrado)",
-      "en": "PEDECIBA course: Genomic Damage by Physical Agents — tools and applications for its study (graduate)",
+      "es": "Curso PEDECIBA: Cultivos celulares",
+      "en": "",
       "levels": [
         "posgrado"
       ]
     },
     {
-      "es": "VIII Curso del Postgrado Latinoamericano en Biofísica (POSLATAM)",
-      "en": "8th Latin American Postgraduate Course in Biophysics (POSLATAM)",
+      "es": "Curso PEDECIBA: La transición de epitelio a mesénquima y su rol en carcinogénesis",
+      "en": "",
       "levels": [
         "posgrado"
       ]
     },
     {
-      "es": "La transición de epitelio a mesénquima y su rol en la carcinogénesis (posgrado)",
-      "en": "Epithelial-to-mesenchymal transition and its role in carcinogenesis (graduate)",
+      "es": "Micropasantías ANEP-PEDECIBA para estudiantes de bachillerato.",
+      "en": "",
       "levels": [
-        "posgrado"
+        "otras"
       ]
     },
     {
-      "es": "Pasantías de 4to año, Profesorado de Biología, CeRP Salto",
-      "en": "4th-year internships, Biology Teacher Training Program, CeRP Salto",
+      "es": "Pasantías de 1er año. para Estudiantes de Biotecnología",
+      "en": "",
+      "levels": [
+        "otras"
+      ]
+    },
+    {
+      "es": "Pasantías grupales de iniciación a la investigación para estudiantes de grado de Licenciatura en BIología Humana, Licenciatura en Biotecnología. Programa CSIC-PAIE",
+      "en": "",
+      "levels": [
+        "otras"
+      ]
+    },
+    {
+      "es": "Pasantía para estudiantes avanzados, individuales, con financiación personal. PEDECIBA-PREXI",
+      "en": "",
+      "levels": [
+        "otras"
+      ]
+    },
+    {
+      "es": "Pasantías de 4to año, Profesorado de Biología, CeRP Salto y CeRP Florida",
+      "en": "",
+      "levels": [
+        "otras"
+      ]
+    },
+    {
+      "es": "Pasantías de 6to año para Metodología Científica II de Facultad de Medicina (ver también en cursos)",
+      "en": "",
       "levels": [
         "otras"
       ]
@@ -315,82 +399,146 @@
   ],
   "outreach": [
     {
-      "es": "\"En qué nos metimos\": ciclo de entrevistas a investigadores del DCB en Radio La Regional",
-      "en": "\"What We Got Ourselves Into\": interview series with DCB researchers on Radio La Regional",
+      "es": "Conferencias, stands y visitas guiadas a nuestros laboratorios en Semana de la Ciencia y Tecnología",
+      "en": "",
       "kinds": [
         "medios"
       ]
     },
     {
-      "es": "Divulgación en el diario El Pueblo",
-      "en": "Science outreach coverage in the newspaper El Pueblo",
+      "es": "Participación en Universidad de Puertas Abiertas",
+      "en": "",
       "kinds": [
         "medios"
       ]
     },
     {
-      "es": "\"Dosis de Ciencia\": ciclo de entrevistas a investigadores en Uniradio",
-      "en": "\"A Dose of Science\": interview series with researchers on Uniradio",
+      "es": "Programas en Radio La Regional y La Regional TV: “Dialogando con la Universidad” y “En qué nos metimos”",
+      "en": "",
       "kinds": [
         "medios"
       ]
     },
     {
-      "es": "Ciclo de divulgación de las Ciencias Biológicas en Radio Uruguay (Salto)",
-      "en": "Biological Sciences outreach series on Radio Uruguay (Salto)",
+      "es": "Notas para la Edicion Central de Subrayado (Canal 10, Montevideo)",
+      "en": "",
       "kinds": [
         "medios"
       ]
     },
     {
-      "es": "Charlas con mujeres rurales, en el marco de un proyecto sobre cáncer y exposición ambiental a agroquímicos",
-      "en": "Talks with rural women, as part of a research project on cancer and environmental exposure to agrochemicals",
+      "es": "Artículos en diarios locales",
+      "en": "",
       "kinds": [
-        "comunidad"
+        "medios"
       ]
     },
     {
-      "es": "Seminario en el Centro de Microbiología y Biología Celular (CMBC) del Instituto Venezolano de Investigaciones Científicas (IVIC)",
-      "en": "Seminar at the Center for Microbiology and Cell Biology (CMBC), Venezuelan Institute for Scientific Research (IVIC)",
-      "kinds": [
-        "eventos"
-      ]
-    },
-    {
-      "es": "Comité organizador del II, IV y VI Congreso Internacional de Educación en Ciencias Básicas, CENUR Litoral Norte",
-      "en": "Organizing committee for the 2nd, 4th, and 6th International Congress on Basic Sciences Education, CENUR Litoral Norte",
-      "kinds": [
-        "eventos"
-      ]
-    },
-    {
-      "es": "Ciclo de Seminarios sobre COVID-19 y métodos de profilaxis",
-      "en": "COVID-19 and prophylaxis methods seminar series",
-      "kinds": [
-        "eventos"
-      ]
-    },
-    {
-      "es": "Conectate a Neurociencias",
-      "en": "\"Connect to Neuroscience\" outreach program",
+      "es": "Participación en Clubes de Ciencia",
+      "en": "",
       "kinds": [
         "educativo"
       ]
     },
     {
-      "es": "Científicos en el aula",
-      "en": "\"Scientists in the Classroom\" outreach program",
+      "es": "Participación en charlas departamentales acerca de Salud Mental",
+      "en": "",
       "kinds": [
-        "educativo"
+        "comunidad"
       ]
     },
     {
-      "es": "Día del Patrimonio en Facultad de Medicina: presentación del Laboratorio de Biofisicoquímica mediante circuito QR",
-      "en": "Heritage Day at the Faculty of Medicine: Biophysical Chemistry Lab presentation via QR-code exhibit",
+      "es": "Organización de Jornadas Académicas de Fondos Submarinos y subfluviales del Uruguay",
+      "en": "",
       "kinds": [
-        "comunidad"
+        "eventos"
+      ]
+    },
+    {
+      "es": "Organización del Congreso SER-CON-CÁN-CER",
+      "en": "",
+      "kinds": [
+        "eventos"
+      ]
+    },
+    {
+      "es": "Organización del VII Simposio CEINBIO en Salto",
+      "en": "",
+      "kinds": [
+        "eventos"
+      ]
+    },
+    {
+      "es": "Organización de las V Jornadas de Biología Humana en Salto",
+      "en": "",
+      "kinds": [
+        "eventos"
+      ]
+    },
+    {
+      "es": "Organización de Congresos Internacionales de Enseñanza de las Ciencias Básicas (CIECIBA II, IV y VI)",
+      "en": "",
+      "kinds": [
+        "eventos"
+      ]
+    },
+    {
+      "es": "Organización de Cursos del Posgrado Latinoamericano de Biofísica (POSLATAM) dependiente de la Federacion Latinoamericana de Sociedades de Biofísica (LAFeBS)",
+      "en": "",
+      "kinds": [
+        "eventos"
       ]
     }
   ],
-  "image": "/images/groups/bfq.jpg"
+  "image": "/images/groups/bfq.jpg",
+  "collaborators": [
+    {
+      "name": "Dr. Rafael Radi",
+      "institution": "Centro CEINBIO (Centro de Investigaciones Biomédicas, Facultad de Medicina, Udelar). El Dr. Peluffo es miembro, con base en el CENUR Litoral Norte, de este Centro en el Espacio Interdisciplinario",
+      "country": "Uruguay",
+      "topic": "Nitración de compuestos aromáticos con peroxinitrito de alta calidad"
+    },
+    {
+      "name": "Dr. Pablo Dans",
+      "institution": "Grupo de Biofísica Computacional, Departamento de Ciencias Biológicas, CENUR Litoral Norte, sede Salto, Udelar",
+      "country": "Uruguay",
+      "topic": "Modelado molecular y química computacional de transportadores"
+    },
+    {
+      "name": "Dr Leonel Malacrida",
+      "institution": "Unidad de Bioimagenología Avanzada, Instituto Pasteur de Montevideo y Hospital de Clínicas, Facultad de Medicina",
+      "country": "Uruguay",
+      "topic": "Imágenes espectrales"
+    },
+    {
+      "name": "Dra Elena Alvareda",
+      "institution": "Departamento de Aguas y suelos",
+      "country": "Uruguay",
+      "topic": "Estudios fisicoquímicos de aguas termales de distintas fuentes"
+    },
+    {
+      "name": "Dr José Manuel Verdes y Dra María Belén Varela",
+      "institution": "Facultad de Veterinaria",
+      "country": "Uruguay",
+      "topic": "Anatomía Patológica de tumores"
+    },
+    {
+      "name": "Ing Marcos Grilli",
+      "institution": "CENUR LN, Salto",
+      "country": "Uruguay",
+      "topic": "Aplicación de macros para análisis de imágenes en tandem"
+    },
+    {
+      "name": "Dra Lucía Monzón y Técnico en Anatomía Patológica Gonzalo Corrales",
+      "institution": "Servicio de Anatomía Patológica, Hospital Regional de Salto",
+      "country": "Uruguay",
+      "topic": "Anatomía Patológica de tumores"
+    },
+    {
+      "name": "Dr Guillermo Moyna",
+      "institution": "Departamento de Química del Litoral, CENUR LN",
+      "country": "Uruguay",
+      "topic": "Resonancia magnética nuclear de bases del ADN y sus uniones enlace de hidrógeno"
+    }
+  ]
 }
