@@ -1,0 +1,27 @@
+# GitLab Pages deploy on git.interior.edu.uy (provided by the CENUR's IT
+# unit). Serves the site at https://dcb.litoralnorte.udelar.edu.uy, at the
+# domain root, so no base path (GitHub Pages keeps /web-dcb, see
+# .github/workflows/deploy.yml).
+image: node:22
+
+deploy-pages:
+  stage: deploy
+  variables:
+    NEXT_PUBLIC_BASE_PATH: ""
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  before_script:
+    # Match the npm version used to generate package-lock.json.
+    - npm install -g npm@11.12.1
+    - npm ci --cache .npm --prefer-offline
+  script:
+    - npm run build
+    - test -s out/index.html
+  pages:
+    publish: out
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'

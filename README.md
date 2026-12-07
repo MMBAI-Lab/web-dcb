@@ -138,6 +138,17 @@ Pasos para habilitar Pages en el repo (una sola vez, en GitHub):
 
 ## Migración al servidor del CENUR (planificada)
 
+> **Actualización (diciembre 2026):** Informática del CENUR publica el
+> sitio con **GitLab Pages** desde el espejo en git.interior.edu.uy (ver
+> paso 0), no con un servidor web propio. El build lo hace
+> `.gitlab-ci.yml` (sin base path, el sitio va en la raíz del dominio) en
+> cada push a `main`. Pasos en GitLab: Settings → CI/CD → Runners →
+> activar los *instance runners*; Deploy → Pages → Domains & Settings →
+> agregar `dcb.litoralnorte.udelar.edu.uy` (Force HTTPS desactivado hasta
+> validar el dominio); Informática carga los registros DNS que muestra
+> GitLab y luego se completa la validación en Deploy → Pages. Los pasos 1 a
+> 4 de abajo quedan como referencia si algún día se usa un servidor propio.
+
 El sitio deja GitHub Pages y pasa a un servidor Linux del CENUR Litoral
 Norte, con su dominio propio: **https://dcb.litoralnorte.udelar.edu.uy**.
 GitHub sigue siendo la fuente del código; el servidor solo sirve los
