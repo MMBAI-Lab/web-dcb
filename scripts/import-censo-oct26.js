@@ -400,7 +400,7 @@ const NAMES = {
   "Tec. Anna Lucia Feris": "Tec. Anna Lucía Feris",
   "Lucia Uruzula": "Lucía Uruzula",
   "Renata Luisa Bona": "Dra. Renata Luisa Bona",
-  "Ivana Silva Fripp": "MSc. Ivana Silva Fripp",
+  "Ivana Silva Fripp": "Dra. Ivana Silva Fripp",
   "Macarena Menoni": "Lic. Macarena Menoni",
   "Guzman Alvarez": "Dr. Guzmán Álvarez",
   "Gabriela Burgueño Rodríguez": "MSc. Gabriela Burgueño Rodríguez",
