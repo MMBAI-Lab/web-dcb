@@ -22,11 +22,11 @@ como código.
 | Animación     | [Framer Motion](https://motion.dev)                       |
 | i18n          | [next-intl](https://next-intl.dev) — `es` (default) / `en` |
 | Tema          | [next-themes](https://github.com/pacocoursey/next-themes) — claro / oscuro |
-| Hosting       | GitHub Pages (export estático, sin servidor)              |
+| Hosting       | GitLab Pages del CENUR (dcb.litoralnorte.udelar.edu.uy); copia en GitHub Pages |
 
 El sitio se compila 100% a HTML/CSS/JS estático (`next build` con
-`output: "export"`) — no requiere Node en producción, ideal para GitHub
-Pages o cualquier hosting estático.
+`output: "export"`) — no requiere Node en producción y sirve en cualquier
+hosting estático (hoy GitLab Pages y GitHub Pages).
 
 ## Estructura del proyecto
 
@@ -77,7 +77,8 @@ public/
     logos/, photos/, staff/    # Activos finales ya curados, listos para usar en el sitio
   .nojekyll                   # Evita que GitHub Pages ignore carpetas con "_" (ej. _next)
 
-.github/workflows/deploy.yml # CI: build estático + deploy a GitHub Pages
+.gitlab-ci.yml               # CI en el GitLab del Interior: build + deploy a GitLab Pages (sitio oficial)
+.github/workflows/deploy.yml # CI en GitHub: build + deploy de la copia en GitHub Pages
 ```
 
 ## Idiomas
@@ -122,42 +123,25 @@ npm run lint
 
 ## Deploy
 
-El deploy es automático vía GitHub Actions (`.github/workflows/deploy.yml`)
-en cada push a `main`: build estático (`next build`) + publicación a GitHub
-Pages con `actions/deploy-pages`.
+Desde diciembre de 2026 el sitio se publica en
+**https://dcb.litoralnorte.udelar.edu.uy** con **GitLab Pages**, desde el
+espejo del repo en el GitLab de la Red de Unidades Informáticas del Interior
+(git.interior.edu.uy), que administra Informática del CENUR. GitHub sigue
+siendo la fuente del código.
 
-Como el repo se publica en `MMBAI-Lab/web-dcb` (página de proyecto, no de
-organización), el build de CI fija `NEXT_PUBLIC_BASE_PATH=/web-dcb` para que
-los assets resuelvan bajo `MMBAI-Lab.github.io/web-dcb/`. Si en el futuro se
-usa un dominio propio (agregando un archivo `public/CNAME`), quitar esa
-variable de entorno del workflow.
+Cada push a `main` dispara dos deploys:
 
-Pasos para habilitar Pages en el repo (una sola vez, en GitHub):
-1. Settings → Pages → Source: **GitHub Actions**.
-2. Hacer push a `main` (o disparar el workflow manualmente).
+- **GitLab Pages (el sitio oficial):** `.gitlab-ci.yml` compila sin base
+  path, porque el sitio va en la raíz del dominio, y publica `out/`. El
+  estado de cada corrida se ve en GitLab, en Build → Pipelines.
+- **GitHub Pages (copia):** `.github/workflows/deploy.yml` compila con
+  `NEXT_PUBLIC_BASE_PATH=/web-dcb` y publica con `actions/deploy-pages` en
+  `MMBAI-Lab.github.io/web-dcb/`, porque el repo es una página de proyecto y
+  no de organización.
 
-## Migración al servidor del CENUR (planificada)
+### Espejo en el GitLab del Interior
 
-> **Actualización (diciembre 2026):** Informática del CENUR publica el
-> sitio con **GitLab Pages** desde el espejo en git.interior.edu.uy (ver
-> paso 0), no con un servidor web propio. El build lo hace
-> `.gitlab-ci.yml` (sin base path, el sitio va en la raíz del dominio) en
-> cada push a `main`. Pasos en GitLab: Settings → CI/CD → Runners →
-> activar los *instance runners*; Deploy → Pages → Domains & Settings →
-> agregar `dcb.litoralnorte.udelar.edu.uy` (Force HTTPS desactivado hasta
-> validar el dominio); Informática carga los registros DNS que muestra
-> GitLab y luego se completa la validación en Deploy → Pages. Los pasos 1 a
-> 4 de abajo quedan como referencia si algún día se usa un servidor propio.
-
-El sitio deja GitHub Pages y pasa a un servidor Linux del CENUR Litoral
-Norte, con su dominio propio: **https://dcb.litoralnorte.udelar.edu.uy**.
-GitHub sigue siendo la fuente del código; el servidor solo sirve los
-archivos estáticos de `out/` (no necesita Node para eso).
-
-### 0. Espejo en el GitLab del Interior
-
-El repo también vive en el GitLab de la Red de Unidades Informáticas del
-Interior: `git@git.interior.edu.uy:pdans/web-dcb.git` (web:
+El repo vive también en `git@git.interior.edu.uy:pdans/web-dcb.git` (web:
 https://git.interior.edu.uy; ojo, *no* `git.interior.udelar.edu.uy`, que no
 existe). Ambos repos se mantienen iguales con un `origin` de push doble,
 configurado una vez en cada máquina desde la que se hace push:
@@ -168,11 +152,49 @@ git remote set-url --add --push origin git@git.interior.edu.uy:pdans/web-dcb.git
 git remote add cenur git@git.interior.edu.uy:pdans/web-dcb.git   # para consultarlo aparte
 ```
 
-Así `git push` sube a los dos; `git pull` sigue bajando de GitHub. Requiere
-la clave SSH de la máquina cargada en GitLab (Preferences → SSH Keys). El
-servidor del CENUR puede tomar el código de este GitLab en el paso 3.
+Así `git push` sube a los dos; `git pull` sigue bajando de GitHub. En cada
+máquina nueva hace falta, una sola vez:
 
-### 1. Relevar el servidor
+1. Cargar su clave SSH pública en GitLab (avatar → Preferences → SSH Keys).
+   Sin eso el push a GitLab falla con `Permission denied (publickey)`.
+2. Aceptar la huella del servidor con `ssh -T git@git.interior.edu.uy`. La
+   huella ED25519 correcta es
+   `SHA256:Gsl2FoiFJGr+A+iUw5jmZrXj8e/YeblW1l0wlbkhP+I`. Mientras no esté
+   aceptada, el push falla con `Host key verification failed`.
+
+Si el push a GitLab falla, GitHub igual queda actualizado: revisar con
+`git fetch cenur && git log -1 cenur/main` que el espejo esté al día, porque
+el sitio oficial solo se actualiza desde ahí.
+
+### Configuración de GitLab Pages (completada en diciembre de 2026)
+
+- [x] Settings → CI/CD → Runners: *instance runners* activados.
+- [x] Deploy → Pages → Domains & Settings: dominio
+      `dcb.litoralnorte.udelar.edu.uy` agregado.
+- [x] Informática cargó en el DNS del CENUR los registros que pidió GitLab:
+      el registro A (164.73.98.35) y el TXT
+      `_gitlab-pages-verification-code.dcb.litoralnorte.udelar.edu.uy`.
+      El dominio quedó validado.
+- [x] HTTPS con certificado emitido por GitLab, y redirección de HTTP a
+      HTTPS (Force HTTPS).
+
+Queda pendiente:
+
+- [ ] Decidir si se mantiene la copia en GitHub Pages o se desactiva
+      (Settings → Pages en GitHub, y quitar `.github/workflows/deploy.yml`).
+- [ ] La redirección `/` → `/es/` la sigue haciendo el navegador
+      (`src/app/page.tsx`). GitLab Pages admite un archivo `_redirects`
+      que permitiría hacerla en el servidor.
+- [ ] Redirigir las URLs conocidas del sitio de Wix a sus equivalentes
+      nuevas, si había enlaces externos a ellas.
+
+### Si algún día se usa un servidor propio
+
+Antes de optar por GitLab Pages se había planificado servir el sitio desde un
+servidor Linux del CENUR. Estos pasos quedan como referencia; el servidor
+solo serviría los archivos estáticos de `out/` (no necesita Node para eso).
+
+#### 1. Relevar el servidor
 
 Antes de tocar nada, averiguar en el servidor:
 
@@ -187,22 +209,13 @@ ls /etc/letsencrypt/live 2>/dev/null     # ¿certificado HTTPS existente?
 ```
 
 Y con el área de informática del CENUR: si GitHub Actions puede entrar por
-SSH al servidor desde afuera (define el paso 3), en qué carpeta se publica
+SSH al servidor desde afuera (define el paso 2), en qué carpeta se publica
 el sitio y con qué usuario.
 
-### 2. Cambios en el repositorio
+#### 2. Cómo llega el sitio al servidor
 
-- [ ] Quitar `NEXT_PUBLIC_BASE_PATH: /web-dcb` de
-      `.github/workflows/deploy.yml`: en el dominio propio el sitio vive en
-      la raíz.
-- [ ] Reemplazar los pasos de GitHub Pages del workflow por el deploy al
-      servidor (paso 3) y desactivar Pages en Settings → Pages.
-- [ ] Actualizar en este README las menciones a GitHub Pages y a
-      `MMBAI-Lab.github.io/web-dcb`.
-
-### 3. Cómo llega el sitio al servidor
-
-Según lo que permita la red del CENUR:
+Compilar sin base path (como `.gitlab-ci.yml`) y, según lo que permita la
+red del CENUR:
 
 - **Si GitHub puede entrar por SSH (preferido):** el workflow compila y
   copia `out/` con `rsync` en cada push a `main`. Requiere una clave
@@ -213,20 +226,16 @@ Según lo que permita la red del CENUR:
   `git pull` de esa rama cada pocos minutos. Tampoco requiere Node en el
   servidor.
 
-### 4. Configuración del servidor web
+#### 3. Configuración del servidor web
 
-- [ ] Raíz del sitio apuntando a la carpeta donde queda `out/`.
-- [ ] Redirección `/` → `/es/` en el servidor (hoy la hace el navegador
-      en `src/app/page.tsx`, porque Pages no permite redirecciones).
-- [ ] URLs con barra final (`trailingSlash: true` en `next.config.ts`):
-      `/es/contacto` debe redirigir a `/es/contacto/`.
-- [ ] Página de error: `out/404.html`.
-- [ ] HTTPS (Let's Encrypt si no hay certificado) y redirección de HTTP a
-      HTTPS.
-- [ ] Cache largo para `/_next/static/` (los nombres de archivo cambian en
-      cada build) y corto para el HTML.
-- [ ] Redirigir las URLs conocidas del sitio de Wix a sus equivalentes
-      nuevas, si había enlaces externos a ellas.
+- Raíz del sitio apuntando a la carpeta donde queda `out/`.
+- Redirección `/` → `/es/` en el servidor.
+- URLs con barra final (`trailingSlash: true` en `next.config.ts`):
+  `/es/contacto` debe redirigir a `/es/contacto/`.
+- Página de error: `out/404.html`.
+- HTTPS (Let's Encrypt si no hay certificado) y redirección de HTTP a HTTPS.
+- Cache largo para `/_next/static/` (los nombres de archivo cambian en cada
+  build) y corto para el HTML.
 
 Ejemplo para nginx (ajustar rutas):
 
@@ -242,24 +251,26 @@ server {
 }
 ```
 
-### 5. Después de la migración: Noticias (Instagram) y Videos (YouTube)
+### Noticias (Instagram) y Videos (YouTube)
 
-Con el servidor propio, ambas se resuelven sin recompilar el sitio: un
-`cron` del servidor baja los datos a una carpeta pública
-(`/datos/noticias.json`, `/datos/videos.json` e imágenes) y las páginas
-Noticias y Videos los leen al abrirse.
+La idea es que se actualicen sin tocar el código: un proceso periódico baja
+los datos a una carpeta pública (`/datos/noticias.json`, `/datos/videos.json`
+e imágenes) y las páginas Noticias y Videos los leen al abrirse. Con GitLab
+Pages no hay un servidor donde correr un `cron`: haría falta un pipeline
+programado de GitLab (Build → Pipeline schedules) que baje los datos y vuelva
+a publicar, o el servidor propio.
 
 - **Videos:** el canal de YouTube publica la lista de sus últimos 15 videos
-  sin clave; el cron va acumulando los nuevos. Para traer el historial
+  sin clave; el proceso va acumulando los nuevos. Para traer el historial
   completo una vez, usar una clave gratuita de la YouTube Data API.
   Necesario: el link del canal.
 - **Noticias:** la cuenta de Instagram del DCB tiene que ser *profesional*
   (Empresa o Creador) y hace falta una app en developers.facebook.com con
   "Instagram API con inicio de sesión de Instagram" y su token. El token
-  vence a los 60 días: el cron lo renueva y lo guarda en un archivo del
-  servidor, fuera de la carpeta pública. Las imágenes se descargan porque
-  los links de Instagram vencen.
-- Ambas requieren que el servidor pueda salir a internet (paso 1).
+  vence a los 60 días: el proceso tiene que renovarlo y guardarlo fuera de
+  la carpeta pública (en GitLab, como variable de CI protegida). Las
+  imágenes se descargan porque los links de Instagram vencen.
+- Ambas requieren salida a internet desde donde corra el proceso.
 
 ## Próximos pasos
 
