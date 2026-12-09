@@ -146,7 +146,7 @@ export const extensionPrograms: Program[] = [
           { name: "MSc. Ana G. Sánchez", group: "Biofisicoquímica", talk: "Mitos y verdades de la radiación ultravioleta" },
           { name: "Dra. Leticia Maya", group: "Virología", talk: "Momentos que inspiran y abren caminos" },
           { name: "Dr. Germán Traglia", group: "Genómica y Bioinformática", talk: "Resistencia a antibióticos, nos quedamos sin armas para defendernos" },
-          { name: "MSc. María José Zuluaga", group: "Biofisicoquímica", talk: "Estrés: una aventura en varios niveles" },
+          { name: "Dra. María José Zuluaga", group: "Biofisicoquímica", talk: "Estrés: una aventura en varios niveles" },
         ],
       },
       {
