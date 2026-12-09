@@ -129,7 +129,7 @@ export const extensionPrograms: Program[] = [
         venue: "Centro de Diálisis de Gremeda",
         poster: "/images/extension/tts-2023-artigas.jpg",
         speakers: [
-          { name: "Mag. Gabriela Burgueño", group: "Genética Molecular Humana", talk: "¿Es posible ser científica/o en Uruguay?" },
+          { name: "MSc. Gabriela Burgueño", group: "Genética Molecular Humana", talk: "¿Es posible ser científica/o en Uruguay?" },
           { name: "Dr. Julio da Luz", group: "Genética Molecular Humana", talk: "Ancestralidad, fármacos y genes" },
           { name: "Dra. Nélida Rodríguez", group: "Genómica y Bioinformática", talk: "El genoma de la cumbia" },
           { name: "Dr. Daniel Peluffo", group: "Biofisicoquímica", talk: "De canales iónicos, TTX, sushi y peces globo" },
@@ -143,10 +143,10 @@ export const extensionPrograms: Program[] = [
         venue: "Liceo N.º 2",
         poster: "/images/extension/tts-2023-bella-union.jpg",
         speakers: [
-          { name: "Mag. Ana G. Sánchez", group: "Biofisicoquímica", talk: "Mitos y verdades de la radiación ultravioleta" },
+          { name: "MSc. Ana G. Sánchez", group: "Biofisicoquímica", talk: "Mitos y verdades de la radiación ultravioleta" },
           { name: "Dra. Leticia Maya", group: "Virología", talk: "Momentos que inspiran y abren caminos" },
           { name: "Dr. Germán Traglia", group: "Genómica y Bioinformática", talk: "Resistencia a antibióticos, nos quedamos sin armas para defendernos" },
-          { name: "Mag. María José Zuluaga", group: "Biofisicoquímica", talk: "Estrés: una aventura en varios niveles" },
+          { name: "MSc. María José Zuluaga", group: "Biofisicoquímica", talk: "Estrés: una aventura en varios niveles" },
         ],
       },
       {
@@ -182,7 +182,7 @@ export const extensionPrograms: Program[] = [
           { name: "Dra. Carolina Fontana", group: "Departamento de Química del Litoral", talk: "Desde el Big Bang a las estrellas: ¿cómo se crearon los elementos de nuestro planeta?" },
           { name: "Dra. Christine Lucas y Dr. Iván González", group: "Ecología Fluvial", talk: "Ecología Fluvial: un laboratorio dedicado al estudio de los ríos y montes del Litoral" },
           { name: "Dra. Lucía Pareja", group: "Departamento de Química del Litoral", talk: "Moléculas enemigas en los alimentos: orígenes y riesgos" },
-          { name: "Ing. Agr. Mag. Isabel García", group: "Departamento de Química del Litoral", talk: "¿Qué son los pesticidas y cómo pueden afectar a nuestro suelo?" },
+          { name: "Ing. Agr. MSc. Isabel García", group: "Departamento de Química del Litoral", talk: "¿Qué son los pesticidas y cómo pueden afectar a nuestro suelo?" },
           { name: "Qca. Macarena Eugui", group: "Departamento de Química del Litoral", talk: "Más allá de los libros de historia: mujeres científicas olvidadas" },
         ],
         note: {

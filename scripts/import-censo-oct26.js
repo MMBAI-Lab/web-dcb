@@ -391,6 +391,8 @@ const TEXT_FIXES = [
   ["Facultad de CIencias", "Facultad de Ciencias"],
   ["Despegue CIentífico", "Despegue Científico"],
   ["Grupo de BIofisicoquímica", "Grupo de Biofisicoquímica"],
+  // The site writes every master's degree as MSc. (DCB, December 2026).
+  ["Mag. ", "MSc. "],
   // Fisiología's group contact, as the DCB asked (December 2026).
   ["\"rcalejo@gmail.com\"", "\"arodriguez@litoralnorte.udelar.edu.uy\""],
 ];
@@ -422,7 +424,7 @@ const NAMES = {
   "José Manuel Venzal": "Dr. José Manuel Venzal",
   "Sabina Victoria Montero": "Dra. Sabina Victoria Montero",
   "Br. Ignacio Rodríguez de Ávila Soto": "Bach. Ignacio Rodríguez de Ávila Soto",
-  "Mag. MV. Diego Almansa": "Mag. M.V. Diego Almansa",
+  "Mag. MV. Diego Almansa": "MSc. M.V. Diego Almansa",
   "Matías Victoria": "Dr. Matías Victoria",
   "Andrés Lizasoain": "Dr. Andrés Lizasoain",
   "Nélida Rodriguez Osorio": "Dra. Nélida Rodríguez Osorio",
