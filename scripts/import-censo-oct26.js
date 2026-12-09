@@ -391,6 +391,8 @@ const TEXT_FIXES = [
   ["Facultad de CIencias", "Facultad de Ciencias"],
   ["Despegue CIentífico", "Despegue Científico"],
   ["Grupo de BIofisicoquímica", "Grupo de Biofisicoquímica"],
+  // Fisiología's group contact, as the DCB asked (December 2026).
+  ["\"rcalejo@gmail.com\"", "\"arodriguez@litoralnorte.udelar.edu.uy\""],
 ];
 
 // How each name is published. People typed their own name; this adds the
@@ -412,7 +414,7 @@ const NAMES = {
   "Gabriela da Rosa": "MSc. Gabriela da Rosa",
   "María José Benítez-Galeano, PhD": "Dra. María José Benítez-Galeano",
   "Daiana Mir": "Dra. Daiana Mir",
-  "Agustina Añasco Podchibiakin": "Lic. Agustina Añasco Podchibiakin",
+  "Agustina Añasco Podchibiakin": "MSc. Agustina Añasco Podchibiakin",
   "Dr. German Matias Traglia": "Dr. Germán Matías Traglia",
   "Paulina Boiani": "Bach. Paulina Boiani",
   "Dra. Ana Maria Soler": "Dra. Ana María Soler",
