@@ -22,11 +22,11 @@ como código.
 | Animación     | [Framer Motion](https://motion.dev)                       |
 | i18n          | [next-intl](https://next-intl.dev) — `es` (default) / `en` |
 | Tema          | [next-themes](https://github.com/pacocoursey/next-themes) — claro / oscuro |
-| Hosting       | GitLab Pages del CENUR (dcb.litoralnorte.udelar.edu.uy); copia en GitHub Pages |
+| Hosting       | GitLab Pages del CENUR (dcb.litoralnorte.udelar.edu.uy)   |
 
 El sitio se compila 100% a HTML/CSS/JS estático (`next build` con
 `output: "export"`) — no requiere Node en producción y sirve en cualquier
-hosting estático (hoy GitLab Pages y GitHub Pages).
+hosting estático.
 
 ## Estructura del proyecto
 
@@ -44,12 +44,11 @@ src/
       investigacion/asociados/page.tsx # Integrantes del DCB sin grupo
       ensenanza/page.tsx
       extension/page.tsx
-      reconocimientos/page.tsx
       contacto/page.tsx      # Una página real por solapa, no un scroll único con todo mezclado
     globals.css             # Tailwind + paleta de marca (teal/crimson/gold del logo del DCB)
   components/
     layout/                 # Header (nav real + banda tricolor), Footer
-    pages/                   # Cuerpo de cada página: Home, Institucional, Investigacion, Ensenanza, Extension, Reconocimientos, Contacto
+    pages/                   # Cuerpo de cada página: Home, Institucional, Investigacion, Ensenanza, Extension, Contacto
     ui/                      # Primitivas visuales: PageBanner, Reveal (animación al hacer scroll)
     theme-provider.tsx, theme-toggle.tsx, language-switcher.tsx, html-lang-sync.tsx
   i18n/
@@ -75,10 +74,9 @@ data/
 public/
   images/
     logos/, photos/, staff/    # Activos finales ya curados, listos para usar en el sitio
-  .nojekyll                   # Evita que GitHub Pages ignore carpetas con "_" (ej. _next)
+  _redirects                  # GitLab Pages: URLs del sitio de Wix → páginas nuevas
 
-.gitlab-ci.yml               # CI en el GitLab del Interior: build + deploy a GitLab Pages (sitio oficial)
-.github/workflows/deploy.yml # CI en GitHub: build + deploy de la copia en GitHub Pages
+.gitlab-ci.yml               # CI en el GitLab del Interior: build + deploy a GitLab Pages
 ```
 
 ## Idiomas
@@ -129,15 +127,25 @@ espejo del repo en el GitLab de la Red de Unidades Informáticas del Interior
 (git.interior.edu.uy), que administra Informática del CENUR. GitHub sigue
 siendo la fuente del código.
 
-Cada push a `main` dispara dos deploys:
+En cada push a `main` que llega a GitLab, `.gitlab-ci.yml` compila el sitio
+sin base path, porque va en la raíz del dominio, y publica `out/`. El estado
+de cada corrida se ve en GitLab, en Build → Pipelines.
 
-- **GitLab Pages (el sitio oficial):** `.gitlab-ci.yml` compila sin base
-  path, porque el sitio va en la raíz del dominio, y publica `out/`. El
-  estado de cada corrida se ve en GitLab, en Build → Pipelines.
-- **GitHub Pages (copia):** `.github/workflows/deploy.yml` compila con
-  `NEXT_PUBLIC_BASE_PATH=/web-dcb` y publica con `actions/deploy-pages` en
-  `MMBAI-Lab.github.io/web-dcb/`, porque el repo es una página de proyecto y
-  no de organización.
+La copia que se publicaba en GitHub Pages (`MMBAI-Lab.github.io/web-dcb/`)
+se apagó en diciembre de 2026: se quitó su workflow. `next.config.ts` y
+`src/lib/asset.ts` siguen aceptando `NEXT_PUBLIC_BASE_PATH` por si alguna vez
+hay que servir el sitio desde una subcarpeta.
+
+### Redirecciones desde el sitio de Wix
+
+El sitio de Wix se servía en este mismo dominio, así que puede haber enlaces
+externos a sus URLs (`/institucional`, `/bfq`, `/moleculasbioctivas`…).
+`public/_redirects` las manda a sus páginas nuevas en `/es/`; las páginas sin
+equivalente van a la más cercana (Reconocimientos → Institucional; COVID-19,
+VI CIECIBA y Pósters → Extensión; Noticias y el blog → inicio). GitLab Pages
+solo aplica una regla si no hay un archivo en esa ruta, así que nunca tapan
+una página del sitio nuevo. Para probar una: `curl -sI
+https://dcb.litoralnorte.udelar.edu.uy/bfq | grep -i location`.
 
 ### Espejo en el GitLab del Interior
 
@@ -180,13 +188,17 @@ el sitio oficial solo se actualiza desde ahí.
 
 Queda pendiente:
 
-- [ ] Decidir si se mantiene la copia en GitHub Pages o se desactiva
-      (Settings → Pages en GitHub, y quitar `.github/workflows/deploy.yml`).
+- [ ] Despublicar la copia en GitHub: Settings → Pages → Unpublish site.
+      Quitar el workflow solo deja de actualizarla; la última versión sigue
+      en línea hasta despublicarla.
+- [ ] Agregar `www.dcb.litoralnorte.udelar.edu.uy` como segundo dominio en
+      Deploy → Pages → Domains & Settings, y pedir a Informática el TXT de
+      verificación que muestre GitLab. El DNS ya lo apunta al mismo servidor,
+      pero GitLab responde 404 y no tiene certificado para él, y los enlaces
+      del sitio de Wix usaban `www`.
 - [ ] La redirección `/` → `/es/` la sigue haciendo el navegador
-      (`src/app/page.tsx`). GitLab Pages admite un archivo `_redirects`
-      que permitiría hacerla en el servidor.
-- [ ] Redirigir las URLs conocidas del sitio de Wix a sus equivalentes
-      nuevas, si había enlaces externos a ellas.
+      (`src/app/page.tsx`). `_redirects` no sirve para eso, porque en `/`
+      hay un `index.html` y el archivo tiene prioridad sobre la regla.
 
 ### Si algún día se usa un servidor propio
 
@@ -208,8 +220,8 @@ curl -sI https://www.youtube.com | head -1
 ls /etc/letsencrypt/live 2>/dev/null     # ¿certificado HTTPS existente?
 ```
 
-Y con el área de informática del CENUR: si GitHub Actions puede entrar por
-SSH al servidor desde afuera (define el paso 2), en qué carpeta se publica
+Y con el área de informática del CENUR: si el CI (de GitLab o de GitHub) puede
+entrar por SSH al servidor desde afuera (define el paso 2), en qué carpeta se publica
 el sitio y con qué usuario.
 
 #### 2. Cómo llega el sitio al servidor
@@ -217,11 +229,11 @@ el sitio y con qué usuario.
 Compilar sin base path (como `.gitlab-ci.yml`) y, según lo que permita la
 red del CENUR:
 
-- **Si GitHub puede entrar por SSH (preferido):** el workflow compila y
+- **Si el CI puede entrar por SSH (preferido):** el pipeline compila y
   copia `out/` con `rsync` en cada push a `main`. Requiere una clave
   SSH de deploy (solo para ese usuario y esa carpeta) guardada como secreto
   del repositorio.
-- **Si no se puede entrar desde afuera:** el workflow publica `out/`
+- **Si no se puede entrar desde afuera:** el pipeline publica `out/`
   compilado en una rama (p. ej. `deploy`) y un `cron` del servidor hace
   `git pull` de esa rama cada pocos minutos. Tampoco requiere Node en el
   servidor.

@@ -1,0 +1,73 @@
+# Redirects for GitLab Pages: old URLs of the Wix site, which was served on
+# this same domain, to their pages on the new site. Each slug is listed with
+# and without a trailing slash. Old pages with no counterpart go to the
+# closest page. Only paths with no file of their own are redirected, so these
+# rules never hide a page of the new site.
+
+/home                                 /es/                                      301
+/home/                                /es/                                      301
+
+/institucional                        /es/institucional/                        301
+/institucional/                       /es/institucional/                        301
+# The Reconocimientos tab was removed; its closest home is Institucional.
+/reconocimientos                      /es/institucional/                        301
+/reconocimientos/                     /es/institucional/                        301
+
+/investigacion                        /es/investigacion/                        301
+/investigacion/                       /es/investigacion/                        301
+/bfq                                  /es/investigacion/bfq/                    301
+/bfq/                                 /es/investigacion/bfq/                    301
+/danslab                              /es/investigacion/danslab/                301
+/danslab/                             /es/investigacion/danslab/                301
+/ecologiafluvial                      /es/investigacion/ecologiafluvial/        301
+/ecologiafluvial/                     /es/investigacion/ecologiafluvial/        301
+/ecología-vertebrados                 /es/investigacion/ecologia-vertebrados/   301
+/ecología-vertebrados/                /es/investigacion/ecologia-vertebrados/   301
+/ecologia-vertebrados                 /es/investigacion/ecologia-vertebrados/   301
+/ecologia-vertebrados/                /es/investigacion/ecologia-vertebrados/   301
+/lgmh                                 /es/investigacion/lgmh/                   301
+/lgmh/                                /es/investigacion/lgmh/                   301
+/libiam                               /es/investigacion/libiam/                 301
+/libiam/                              /es/investigacion/libiam/                 301
+/ugb                                  /es/investigacion/ugb/                    301
+/ugb/                                 /es/investigacion/ugb/                    301
+/virologiamolec                       /es/investigacion/virologiamolec/         301
+/virologiamolec/                      /es/investigacion/virologiamolec/         301
+/vyet                                 /es/investigacion/vyet/                   301
+/vyet/                                /es/investigacion/vyet/                   301
+# Wix slugs that did not match the group's name.
+/moleculasbioctivas                   /es/investigacion/moleculas-bioactivas/   301
+/moleculasbioctivas/                  /es/investigacion/moleculas-bioactivas/   301
+/copy-of-moléculas-bioactivas         /es/investigacion/rumiantes/              301
+/copy-of-moléculas-bioactivas/        /es/investigacion/rumiantes/              301
+/copy-of-genómica-y-bioinformática    /es/investigacion/inmunologia-biotecnologia/ 301
+/copy-of-genómica-y-bioinformática/   /es/investigacion/inmunologia-biotecnologia/ 301
+/investigadoresasociados              /es/investigacion/asociados/              301
+/investigadoresasociados/             /es/investigacion/asociados/              301
+/copy-of-investigadores-asociados     /es/investigacion/asociados/              301
+/copy-of-investigadores-asociados/    /es/investigacion/asociados/              301
+
+/enseñanza                            /es/ensenanza/                            301
+/enseñanza/                           /es/ensenanza/                            301
+/ensenanza                            /es/ensenanza/                            301
+/ensenanza/                           /es/ensenanza/                            301
+
+/extension                            /es/extension/                            301
+/extension/                           /es/extension/                            301
+# COVID-19, the VI CIECIBA and its posters are now sections of Extensión.
+/covid-19                             /es/extension/                            301
+/covid-19/                            /es/extension/                            301
+/vicieciba                            /es/extension/                            301
+/vicieciba/                           /es/extension/                            301
+/postereje1                           /es/extension/                            301
+/postereje1/                          /es/extension/                            301
+
+/contacto                             /es/contacto/                             301
+/contacto/                            /es/contacto/                             301
+
+# The news section and its blog were discontinued.
+/noticias                             /es/                                      302
+/noticias/                            /es/                                      302
+/blog                                 /es/                                      302
+/blog/*                               /es/                                      302
+/post/*                               /es/                                      302

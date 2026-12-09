@@ -3,9 +3,9 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
-// GitHub Pages project sites are served from /<repo-name>/, so the base
-// path must be injected at build time via NEXT_PUBLIC_BASE_PATH when
-// deploying there. Leave unset for local dev or a custom domain.
+// The site is served at the root of its domain (GitLab Pages), so no base
+// path is set. NEXT_PUBLIC_BASE_PATH stays supported for serving it from a
+// subfolder, such as a GitHub Pages project site (/<repo-name>/).
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
