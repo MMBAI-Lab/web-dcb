@@ -132,7 +132,11 @@ sin base path, porque va en la raíz del dominio, y publica `out/`. El estado
 de cada corrida se ve en GitLab, en Build → Pipelines.
 
 La copia que se publicaba en GitHub Pages (`MMBAI-Lab.github.io/web-dcb/`)
-se apagó en diciembre de 2026: se quitó su workflow. `next.config.ts` y
+se retiró en diciembre de 2026. En su lugar,
+`.github/workflows/pages-redirect.yml` publica ahí una página
+(`.github/pages-redirect/`) que manda cada URL vieja a la misma ruta en el
+dominio nuevo, para que no queden dos copias del sitio ni enlaces rotos.
+`next.config.ts` y
 `src/lib/asset.ts` siguen aceptando `NEXT_PUBLIC_BASE_PATH` por si alguna vez
 hay que servir el sitio desde una subcarpeta.
 
@@ -186,11 +190,11 @@ el sitio oficial solo se actualiza desde ahí.
 - [x] HTTPS con certificado emitido por GitLab, y redirección de HTTP a
       HTTPS (Force HTTPS).
 
+- [x] La copia en GitHub Pages redirige al dominio nuevo
+      (`pages-redirect.yml`, ver Deploy).
+
 Queda pendiente:
 
-- [ ] Despublicar la copia en GitHub: Settings → Pages → Unpublish site.
-      Quitar el workflow solo deja de actualizarla; la última versión sigue
-      en línea hasta despublicarla.
 - [ ] Agregar `www.dcb.litoralnorte.udelar.edu.uy` como segundo dominio en
       Deploy → Pages → Domains & Settings, y pedir a Informática el TXT de
       verificación que muestre GitLab. El DNS ya lo apunta al mismo servidor,
