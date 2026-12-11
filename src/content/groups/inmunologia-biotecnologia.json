@@ -96,6 +96,16 @@
       "links": {
         "cvuy": "https://exportcvuy.anii.org.uy/cv/?99b60be49df14ae695477cef5fad5d5620e7f247e76c7587ae8e48e98250758737b0cc49ab2313b187da69f2e9849ccf922b21ead5a5c7187e0e4ee2c0e27d2d"
       }
+    },
+    {
+      "name": "Bach. Paulina Boiani",
+      "title": "Estudiante de Licenciatura en Biología Humana",
+      "photo": "/images/people/paulina-boiani.jpg",
+      "thesis": {
+        "level": "grado",
+        "program": "Licenciatura en Biología Humana, CENUR Litoral Norte",
+        "advisors": "MSc. Oscar Irabuena, Lic. Andrea Texo"
+      }
     }
   ],
   "teaching": [

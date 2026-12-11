@@ -203,19 +203,15 @@
     ],
     "coordTitle": "Equipo de coordinación",
     "coord": [
-      "Prof. Dr. R. Daniel Peluffo — Coordinador",
-      "Lic. Ana Egaña — Asistente de coordinación",
-      "Lic. Andrea Texo — Ayudante de coordinación",
-      "Bach. Zoraima Artía",
-      "MSc. Agustina Añasco Podchibiakin"
+      "Lic. Andrea Texo — Coordinadora",
+      "MSc. Agustina Añasco Podchibiakin — Coordinadora"
     ],
     "cbbContactLabel": "Contacto del CBB",
     "cbbContact": "ciclobiologiabioquimica@gmail.com",
     "lbhTitle": "Licenciatura en Biología Humana",
     "lbh": "La Licenciatura en Biología Humana (LBH) está presente en el CENUR Litoral Norte desde antes de su conformación en 2014, acompañando activamente las etapas de su creación. Es parte del Departamento de Ciencias Biológicas, cuyo Servicio de Referencia Académica es la Facultad de Ciencias. En Paysandú, la LBH trabaja en estrecha relación con los equipos docentes y de investigación del área de la Salud, y se integró al grupo de trabajo que elaboró la propuesta del CIO-Salud del Centro Universitario de Paysandú.",
     "lbhCoord": [
-      "Dra. Nélida Rodríguez Osorio",
-      "Dra. Ileana Corvo"
+      "Lic. Ana Egaña"
     ],
     "lbhContactLabel": "Contacto de la LBH",
     "lbhContact": "lbh.interior@gmail.com",
@@ -235,6 +231,11 @@
     "statTheses": "Tesis en curso",
     "featuredLabel": "Coordinado por el DCB",
     "biotecTitle": "Licenciatura en Biotecnología",
+    "biotecCoordTitle": "Coordinación en el CENUR",
+    "biotecCoord": [
+      "Dra. Nélida Rodríguez Osorio",
+      "Dra. Ileana Corvo"
+    ],
     "biotec": "El DCB coordina la Licenciatura en Biotecnología de forma análoga al CBB, aportando el cuerpo docente de sus grupos de investigación. Varios cursos del Departamento —Biología Molecular, Introducción a la Microbiología, entre otros— se dictan de forma conjunta para el CBB, la Licenciatura en Biotecnología y la Licenciatura en Biología Humana, aprovechando la infraestructura de la plataforma de investigación de la sede Salto.",
     "cioctTitle": "Ciclo Inicial Optativo Científico-Tecnológico (CIO-CT)",
     "cioct": "El DCB también participa del CIO-CT, un ciclo inicial optativo de un año y 80 créditos dictado en Salto y Paysandú, que habilita el ingreso a carreras del área científico-tecnológica —entre ellas Biología, Bioquímica, Ingeniería Biológica y Química Farmacéutica— y funciona, junto al CIO-Salud, como puerta de entrada regional a la Licenciatura en Biología Humana."

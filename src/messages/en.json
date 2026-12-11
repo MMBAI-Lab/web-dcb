@@ -203,19 +203,15 @@
     ],
     "coordTitle": "Coordination team",
     "coord": [
-      "Prof. Dr. R. Daniel Peluffo — Coordinator",
-      "Lic. Ana Egaña — Coordination assistant",
-      "Lic. Andrea Texo — Coordination aide",
-      "Bach. Zoraima Artía",
-      "MSc. Agustina Añasco Podchibiakin"
+      "Lic. Andrea Texo — Coordinator",
+      "MSc. Agustina Añasco Podchibiakin — Coordinator"
     ],
     "cbbContactLabel": "CBB contact",
     "cbbContact": "ciclobiologiabioquimica@gmail.com",
     "lbhTitle": "Bachelor's in Human Biology",
     "lbh": "The Bachelor's in Human Biology (LBH) has been present at CENUR Litoral Norte since before its formal establishment in 2014, actively accompanying each stage of its creation. It is part of the Department of Biological Sciences, whose Academic Reference unit is Facultad de Ciencias. In Paysandú, the LBH works closely with teaching and research teams in the health field, and joined the working group that drafted the CIO-Salud proposal at the Paysandú University Center.",
     "lbhCoord": [
-      "Dr. Nélida Rodríguez Osorio",
-      "Dr. Ileana Corvo"
+      "Lic. Ana Egaña"
     ],
     "lbhContactLabel": "LBH contact",
     "lbhContact": "lbh.interior@gmail.com",
@@ -235,6 +231,11 @@
     "statTheses": "Theses under way",
     "featuredLabel": "Coordinated by the DCB",
     "biotecTitle": "Biotechnology degree program",
+    "biotecCoordTitle": "Coordination at CENUR",
+    "biotecCoord": [
+      "Dr. Nélida Rodríguez Osorio",
+      "Dr. Ileana Corvo"
+    ],
     "biotec": "The DCB coordinates the Biotechnology degree program in the same way as the CBB, staffing it with faculty from its research groups. Several departmental courses — Molecular Biology and Introduction to Microbiology, among others — are taught jointly for the CBB, the Biotechnology degree, and the Human Biology degree, drawing on the research platform facilities at the Salto campus.",
     "cioctTitle": "Optional Initial Cycle, Scientific-Technological Area (CIO-CT)",
     "cioct": "The DCB also takes part in the CIO-CT, a one-year, 80-credit optional entry cycle taught in Salto and Paysandú that opens the way into scientific-technological degrees — Biology, Biochemistry, Biological Engineering, and Pharmaceutical Chemistry among them — and serves, alongside CIO-Salud, as the regional gateway into the Human Biology degree."

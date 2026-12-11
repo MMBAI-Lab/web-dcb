@@ -255,7 +255,18 @@ const AMENDMENTS = {
   // ECoFauna has two areas (Ecología, Comportamiento); both funded projects
   // are Comportamiento's, and a bare "Responsable" read as the lead's.
   "ecologia-vertebrados": { projectRoles: "Área Comportamiento" },
-  danslab: { memberTitles: { "MSc. Rafael Sauto": "Estudiante de Doctorado en Ciencias Agrarias" } },
+  danslab: {
+    memberTitles: { "MSc. Rafael Sauto": "Estudiante de Doctorado en Ciencias Agrarias" },
+    // Her intermediate internship was here; her thesis is with the LIB
+    // (Andrea Texo, December 2026), so it is listed there instead.
+    addMembers: [
+      {
+        name: "Bach. Paulina Boiani",
+        title: "Pasante de grado (pasantía intermedia, orientación: Dr. Germán Traglia)",
+        thesis: undefined,
+      },
+    ],
+  },
   ecologiafluvial: {
     dropCollaborators: ["Edgardo Bevilaqva", "Patricia Sandes"],
   },
@@ -271,6 +282,18 @@ const AMENDMENTS = {
   "inmunologia-biotecnologia": {
     // The LIB asked to drop its "Comunidad y territorio" outreach.
     dropOutreachKinds: ["comunidad"],
+    addMembers: [
+      {
+        name: "Bach. Paulina Boiani",
+        title: "Estudiante de Licenciatura en Biología Humana",
+        photo: "/images/people/paulina-boiani.jpg",
+        thesis: {
+          level: "grado",
+          program: "Licenciatura en Biología Humana, CENUR Litoral Norte",
+          advisors: "MSc. Oscar Irabuena, Lic. Andrea Texo",
+        },
+      },
+    ],
     renameTeaching: {
       "Virología: aspectos epidemiológicos y la importancia del laboratorio de bioseguridad de nivel 3 (BSL-3)": VIROLOGIA_BSL3,
     },

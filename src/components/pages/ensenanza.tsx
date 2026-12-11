@@ -182,6 +182,10 @@ export function Ensenanza() {
             </p>
             <h3 className="mt-2 font-serif text-xl font-medium">{t("biotecTitle")}</h3>
             <p className="mt-3 text-sm leading-relaxed text-foreground/75">{t("biotec")}</p>
+            <h4 className="mt-5 text-sm font-semibold uppercase tracking-wide text-teal">
+              {t("biotecCoordTitle")}
+            </h4>
+            <List items={t.raw("biotecCoord") as string[]} />
           </div>
 
           <div className="mt-6 rounded-2xl border border-border bg-surface p-6">

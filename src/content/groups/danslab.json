@@ -230,13 +230,8 @@
     },
     {
       "name": "Bach. Paulina Boiani",
-      "title": "",
-      "photo": "/images/people/paulina-boiani.jpg",
-      "thesis": {
-        "level": "grado",
-        "program": "Licenciatura en Biología Humana, CENUR Litoral Norte",
-        "advisors": "Dr. Germán Traglia"
-      }
+      "title": "Pasante de grado (pasantía intermedia, orientación: Dr. Germán Traglia)",
+      "photo": "/images/people/paulina-boiani.jpg"
     },
     {
       "name": "Sofía Almirón",
