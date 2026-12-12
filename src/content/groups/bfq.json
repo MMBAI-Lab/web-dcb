@@ -117,8 +117,11 @@
   ],
   "lead": {
     "name": "Dr. R. Daniel Peluffo",
-    "title": "Profesor, Responsable del Grupo de Biofisicoquímica (Gdo 5, 40 hs/sem, DT)",
-    "photo": "/images/people/daniel-peluffo.png"
+    "title": "Profesor Titular (Gdo 5, 40 hs/sem)",
+    "photo": "/images/people/daniel-peluffo.png",
+    "links": {
+      "cvuy": "https://exportcvuy.anii.org.uy/cv/?9a71f2e5117d06bd2fdf44ecf120f3b5220ec19a16feed8255134246d71daf4efe567e17618a11fd00a1c779befbf6920fed7ae170ef5b7c9df875d04347051d"
+    }
   },
   "members": [
     {
@@ -135,7 +138,7 @@
       "title": "Profesora Adjunta (Gdo 3, 40 hs/sem, DT)",
       "photo": "/images/people/maria-jose-zuluaga.jpg",
       "links": {
-        "cvuy": "https://exportcvuy.anii.org.uy//cv/?735d543febdade29fc83cec68d3edad9fd2f58461dc4a7b1504cd16fb3120b7b8189de94dfa8d9d2bae0f80d97a775bacb35ac4db6e87eb268c60e7b471b8db0",
+        "cvuy": "https://exportcvuy.anii.org.uy/cv/?735d543febdade29fc83cec68d3edad9fd2f58461dc4a7b1504cd16fb3120b7b8189de94dfa8d9d2bae0f80d97a775bacb35ac4db6e87eb268c60e7b471b8db0",
         "profile": "https://scholar.google.com/citations?user=rK6UOLAAAAAJ&hl=es&oi=ao"
       }
     },
@@ -209,7 +212,7 @@
         "advisors": "Dra. Laura Lafon-Hughes, Dr. Daniel Peluffo"
       },
       "links": {
-        "cvuy": "https://exportcvuy.anii.org.uy//cv/?d48d13f0be7946eb8096687603d74a30"
+        "cvuy": "https://exportcvuy.anii.org.uy/cv/?d48d13f0be7946eb8096687603d74a30"
       }
     }
   ],

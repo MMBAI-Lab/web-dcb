@@ -10,7 +10,7 @@
 // emails and CV links): the two .xlsx response sheets exported from Forms,
 // plus the Drive upload folders FotosIndividuales/ and CaratulaWeb/. Each
 // later export is a superset of the earlier ones (the forms stayed open), so
-// the default is the latest: censo_oct26_extension_3 (December 2026). An
+// the default is the latest: censo_oct26_extension_4 (December 2026). An
 // export may carry only one of the forms: whatever it lacks (a sheet, a photo)
 // is taken from the newest earlier data/censo_oct26*/ that has it.
 //
@@ -31,7 +31,7 @@ const ROOT = path.join(__dirname, "..");
 const DIR_ARG = process.argv.find((a) => a.startsWith("--dir="));
 const CENSO = DIR_ARG
   ? path.resolve(DIR_ARG.slice("--dir=".length))
-  : path.join(ROOT, "data", "censo_oct26_extension_3");
+  : path.join(ROOT, "data", "censo_oct26_extension_4");
 // The chosen export first, then every earlier one, newest first.
 const SOURCES = [
   CENSO,
@@ -166,6 +166,10 @@ const NEW_GROUPS = {
 // Rows of the person form that repeat an earlier row for the same group.
 const DUPLICATE_ROWS = new Set(["moleculas-bioactivas|MSc. Krislly R. Ramírez"]);
 
+// People who sent the form again under the same name: only their latest row
+// counts (Serrana Ambite resent hers with a new photo, December 2026).
+const RESUBMITTED = new Set(["ecologiafluvial|Serrana Ambite"]);
+
 // Person-form row -> the existing roster entry it updates, when the names are
 // too different to match automatically.
 const MATCH_OVERRIDES = {
@@ -268,7 +272,8 @@ const AMENDMENTS = {
     ],
   },
   ecologiafluvial: {
-    dropCollaborators: ["Edgardo Bevilaqva", "Patricia Sandes"],
+    // Sofia Acosta joined as a member in December 2026.
+    dropCollaborators: ["Edgardo Bevilaqva", "Patricia Sandes", "Sofia Acosta"],
   },
   virologiamolec: {
     // Its short name for the BSL-3 course LIB lists in full.
@@ -416,6 +421,7 @@ const TEXT_FIXES = [
   ["Grupo de BIofisicoquímica", "Grupo de Biofisicoquímica"],
   // The site writes every master's degree as MSc. (DCB, December 2026).
   ["Mag. ", "MSc. "],
+  ["exportcvuy.anii.org.uy//cv/", "exportcvuy.anii.org.uy/cv/"],
   // Fisiología's group contact, as the DCB asked (December 2026).
   ["\"rcalejo@gmail.com\"", "\"arodriguez@litoralnorte.udelar.edu.uy\""],
 ];
@@ -476,6 +482,10 @@ const NAMES = {
   "Serrana Ambite": "MSc. Serrana Ambite",
   "Noelia Gobel": "Dra. Noelia Gobel",
   "Wiston Albieni": "Tec. Wiston Albieni",
+  // December 2026 export
+  "Sofia Acosta Nabune": "MSc. Sofia Acosta Nabune",
+  "R. Daniel Peluffo": "Dr. R. Daniel Peluffo",
+  "Emiliano de los Santos": "Tec. Cons. y Áreas Nat. Emiliano de los Santos",
 };
 
 // Positions whose wording the generic normalizer below can't fix.
@@ -685,7 +695,7 @@ const PHOTOS = {
   "Lic. Manuel Urteaga": "ManuelUrteaga - Manuel Urteaga.jpeg",
   "MSc. Pilar Ojeda": "Pilar Ojeda - Pilar Ojeda.JPG",
   "MSc. Andrea Somma": "AndreaSomma - Andrea Somma.jpg",
-  "Serrana Ambite": "WhatsApp Image 2026-10-20 at 12.04.48 - Serrana Ambite.jpeg",
+  "Serrana Ambite": "Serrana Ambite - Christine Lucas.jpeg",
   "Noelia Gobel": "NoeliaGobel - Noelia Gobel.jpeg",
   "MSc. Nadia Kacevas": "NadiaKacevas - Nadia Kacevas.jpg",
   "Elías José Brum Vega": "IMG_2359 - Elias Brum.jpeg",
@@ -693,6 +703,9 @@ const PHOTOS = {
   "Wiston Albieni": "4 - Wiston Albieni.jpeg",
   "Dra. Franca Stábile": "FrancaStábile - Franca Stábile.jpeg",
   "PhD. MSc. Laura Lafon Hughes": "Clipboard - Laura Lafon-Hughes.tif",
+  // December 2026: Ecología Fluvial's lead uploaded these for her group.
+  "Sofia Acosta Nabune": "Sofia Acosta - Christine Lucas.jpg",
+  "Emiliano de los Santos": "Emi - Christine Lucas.png",
 };
 
 // Portraits where the person is small in the frame (full-body or scenery
@@ -957,7 +970,7 @@ function applyGroupForm(group, row, ctx) {
 // ---------------------------------------------------------------------------
 // People
 // ---------------------------------------------------------------------------
-const PREFIX = /^((?:Prof\.|Dr\.|Dra\.|Lic\.|MSc\.|Mag\.|M\.V\.|Q\.F\.|Quím\.|BQ\.|Bach\.|Br\.|Tec\.|Ing\.|Elec\.|DCV|DMTV\.|PhD\.|Lic \(candidate\)\.)\s*)+/;
+const PREFIX = /^((?:Prof\.|Dr\.|Dra\.|Lic\.|MSc\.|Mag\.|M\.V\.|Q\.F\.|Quím\.|BQ\.|Bach\.|Br\.|Tec\. Cons\. y Áreas Nat\.|Tec\.|Ing\.|Elec\.|DCV|DMTV\.|PhD\.|Lic \(candidate\)\.)\s*)+/;
 const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 function personKey(name) {
   return fold(name.replace(PREFIX, ""))
@@ -1098,6 +1111,7 @@ async function main() {
     if (!slug) throw new Error(`Unknown group "${row.Grupo}"`);
     const rowKey = `${slug}|${typed}`;
     if (DUPLICATE_ROWS.has(rowKey)) continue;
+    if (RESUBMITTED.has(rowKey) && row !== personRows.findLast((r) => `${GROUP_OVERRIDES[r["Nombre completo"].trim()] ?? GROUP_SLUGS[r.Grupo]}|${r["Nombre completo"].trim()}` === rowKey)) continue;
     if (seen.has(rowKey)) throw new Error(`Duplicate row ${rowKey}`);
     seen.add(rowKey);
 

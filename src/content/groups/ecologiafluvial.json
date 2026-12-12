@@ -110,7 +110,7 @@
     "title": "Profesor Adjunto (Gdo 3, 40 hs/sem, DT)",
     "photo": "/images/people/ivan-gonzalez.jpg",
     "links": {
-      "cvuy": "https://exportcvuy.anii.org.uy//cv/?bfdcc1ae2cf66559ec76193ce7d31a41b7e7cfbaacf1244ab8e23421b0e6717b73898ce71c468061a2c1fa64c22cc3ef6c3dc6f56269139dc7735103f68f2e08",
+      "cvuy": "https://exportcvuy.anii.org.uy/cv/?bfdcc1ae2cf66559ec76193ce7d31a41b7e7cfbaacf1244ab8e23421b0e6717b73898ce71c468061a2c1fa64c22cc3ef6c3dc6f56269139dc7735103f68f2e08",
       "profile": "https://scholar.google.com/citations?user=iIRBy3cAAAAJ&hl=es&oi=ao"
     }
   },
@@ -134,7 +134,7 @@
       "title": "Asistente (Gdo 2, 30 hs/sem)",
       "photo": "/images/people/ivana-silva.jpg",
       "links": {
-        "cvuy": "https://exportcvuy.anii.org.uy//cv/?24887c156a8f8e734a3bb737344b4be79103b4a4b23867a521c84528492fcae1dd3d312d8fa36d9debb682c7fc1dba14628644a47b71d9a30f7a9f845d057d56",
+        "cvuy": "https://exportcvuy.anii.org.uy/cv/?24887c156a8f8e734a3bb737344b4be79103b4a4b23867a521c84528492fcae1dd3d312d8fa36d9debb682c7fc1dba14628644a47b71d9a30f7a9f845d057d56",
         "profile": "https://orcid.org/0000-0003-1999-9881"
       }
     },
@@ -163,12 +163,12 @@
       "photo": "/images/people/serrana-ambite.jpg",
       "thesis": {
         "level": "doctorado",
-        "program": "Doctorado en Ciencias Biológicas, PEDECIBA",
+        "program": "PEDECIBA Biología",
         "advisors": "Dra. Christine Lucas"
       },
       "links": {
         "cvuy": "https://exportcvuy.anii.org.uy/cv/?fd570fdfdebd5057fbe3205acea63d04",
-        "profile": "https://orcid.org/0009-0001-6677-4231"
+        "profile": "https://scholar.google.com/citations?user=8KuDWpwAAAAJ&hl=en"
       }
     },
     {
@@ -194,7 +194,7 @@
         "advisors": "Dr. Gabriel Laufer, Dra. Leticia Bidergaray-Batista, Dr. Iván González-Bergonzoni"
       },
       "links": {
-        "cvuy": "https://exportcvuy.anii.org.uy//cv/?01f9e837bb7903705d745c34847e608b",
+        "cvuy": "https://exportcvuy.anii.org.uy/cv/?01f9e837bb7903705d745c34847e608b",
         "profile": "https://www.researchgate.net/profile/Nadia-Kacevas?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoiaG9tZSIsInBvc2l0aW9uIjoiZ2xvYmFsSGVhZGVyIn19"
       }
     },
@@ -267,15 +267,25 @@
       "links": {
         "cvuy": "https://exportcvuy.anii.org.uy/cv/?3cd5df634af76bd218f8155c97f5e9ca82d0e37a97ce7047a79e3949bce442c02ac25a6133d50d8c10f1dd7b16da99943fbead5492e88cea3b1a5ef89d87f584"
       }
+    },
+    {
+      "name": "MSc. Sofia Acosta Nabune",
+      "title": "Ayudante (Gdo 1, 10 hs/sem)",
+      "photo": "/images/people/sofia-acosta-nabune.jpg",
+      "links": {
+        "cvuy": "https://exportcvuy.anii.org.uy/cv/?1b170646e830ad9641ec774917ce4c04",
+        "profile": "https://www.linkedin.com/in/acosta-nabune-sofia/"
+      }
+    },
+    {
+      "name": "Tec. Cons. y Áreas Nat. Emiliano de los Santos",
+      "title": "Ayudante (Gdo 1, 30 hs/sem)",
+      "photo": "/images/people/emiliano-de-los-santos.jpg"
     }
   ],
   "collaborators": [
     {
       "name": "Dra. Anahí López",
-      "institution": ""
-    },
-    {
-      "name": "MSc. Sofia Acosta",
       "institution": ""
     }
   ],
